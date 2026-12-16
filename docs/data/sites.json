@@ -4,6 +4,674 @@
   "title": "Web全栈网址大全",
   "items": [
     {
+      "name": "AI 工具/助手",
+      "order": 0,
+      "items": [
+        {
+          "url": "https://chatgpt.com/",
+          "favicon": "images/vendor/chatgpt.svg?v=1797422220",
+          "name": "ChatGPT",
+          "items": []
+        },
+        {
+          "url": "https://claude.ai/",
+          "favicon": "images/vendor/claude.svg?v=1797422220",
+          "name": "Claude",
+          "items": []
+        },
+        {
+          "url": "https://gemini.google.com/",
+          "favicon": "images/vendor/gemini.svg?v=1797422220",
+          "name": "Gemini",
+          "items": []
+        },
+        {
+          "url": "https://chat.deepseek.com/",
+          "favicon": "images/vendor/deepseek.svg?v=1797422220",
+          "name": "DeepSeek",
+          "items": []
+        },
+        {
+          "url": "https://copilot.microsoft.com/",
+          "favicon": "images/vendor/copilot.svg?v=1797422220",
+          "name": "Microsoft Copilot",
+          "items": []
+        },
+        {
+          "url": "https://grok.com/",
+          "favicon": "images/vendor/grok.svg?v=1797422220",
+          "name": "Grok",
+          "items": []
+        },
+        {
+          "url": "https://www.kimi.com/",
+          "favicon": "images/vendor/kimi.svg?v=1797422220",
+          "name": "Kimi",
+          "items": []
+        },
+        {
+          "url": "https://tongyi.aliyun.com/qianwen/",
+          "favicon": "images/vendor/qwen.svg?v=1797422220",
+          "name": "通义千问",
+          "items": []
+        },
+        {
+          "url": "https://www.doubao.com/chat/",
+          "favicon": "images/vendor/doubao.svg?v=1797422220",
+          "name": "豆包",
+          "items": []
+        },
+        {
+          "url": "https://chatglm.cn/",
+          "favicon": "images/vendor/chatglm.svg?v=1797422220",
+          "name": "智谱清言",
+          "items": []
+        },
+        {
+          "url": "https://www.perplexity.ai/",
+          "favicon": "images/vendor/perplexity.svg?v=1797422220",
+          "name": "Perplexity",
+          "items": []
+        },
+        {
+          "url": "https://chat.mistral.ai/",
+          "favicon": "images/vendor/mistral.svg?v=1797422220",
+          "name": "Mistral",
+          "items": []
+        },
+        {
+          "name": "Hugging Face Chat",
+          "url": "https://huggingface.co/chat/",
+          "favicon": "images/vendor/huggingface.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai/chat",
+          "favicon": "images/vendor/openrouter.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "AI 编程",
+          "items": [
+            {
+              "name": "OpenCode",
+              "url": "https://opencode.ai/",
+              "favicon": "images/vendor/opencode.svg?v=1797437460"
+            },
+            {
+              "name": "GitHub Copilot",
+              "url": "https://github.com/features/copilot",
+              "favicon": "images/vendor/github-copilot.svg?v=1797437926"
+            },
+            {
+              "name": "Windsurf",
+              "url": "https://windsurf.com/",
+              "favicon": "images/vendor/windsurf.svg?v=1797437926"
+            },
+            {
+              "name": "v0",
+              "url": "https://v0.dev/",
+              "favicon": "images/vendor/v0.svg?v=1797437926"
+            },
+            {
+              "name": "Replit Agent",
+              "url": "https://replit.com/ai",
+              "favicon": "images/vendor/replit-agent.svg?v=1797437926"
+            },
+            {
+              "name": "Bolt.new",
+              "url": "https://bolt.new/",
+              "favicon": "images/vendor/bolt-new.svg?v=1797437926"
+            },
+            {
+              "name": "Lovable",
+              "url": "https://lovable.dev/",
+              "favicon": "images/vendor/lovable.svg?v=1797438105"
+            },
+            {
+              "name": "Tabnine",
+              "url": "https://www.tabnine.com/",
+              "favicon": "images/vendor/tabnine.svg?v=1797437926"
+            },
+            {
+              "name": "Cline",
+              "url": "https://cline.bot/",
+              "favicon": "images/vendor/cline.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "AI 图像生成",
+          "items": [
+            {
+              "name": "Midjourney",
+              "url": "https://www.midjourney.com/",
+              "favicon": "images/vendor/midjourney.svg?v=1797437926"
+            },
+            {
+              "name": "DreamStudio",
+              "url": "https://dreamstudio.ai/",
+              "favicon": "images/vendor/dreamstudio.svg?v=1797438105"
+            },
+            {
+              "name": "Leonardo.Ai",
+              "url": "https://leonardo.ai/",
+              "favicon": "images/vendor/leonardo.svg?v=1797437926"
+            },
+            {
+              "name": "Adobe Firefly",
+              "url": "https://www.adobe.com/products/firefly.html",
+              "favicon": "images/vendor/adobe-firefly.svg?v=1797437926"
+            },
+            {
+              "name": "Ideogram",
+              "url": "https://ideogram.ai/",
+              "favicon": "images/vendor/ideogram.svg?v=1797437926"
+            },
+            {
+              "name": "Recraft",
+              "url": "https://www.recraft.ai/",
+              "favicon": "images/vendor/recraft.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "AI 视频生成",
+          "items": [
+            {
+              "name": "Sora",
+              "url": "https://sora.com/",
+              "favicon": "images/vendor/sora.svg?v=1797437926"
+            },
+            {
+              "name": "Runway",
+              "url": "https://runwayml.com/",
+              "favicon": "images/vendor/runway.svg?v=1797437926"
+            },
+            {
+              "name": "Pika",
+              "url": "https://pika.art/",
+              "favicon": "images/vendor/pika.svg?v=1797437926"
+            },
+            {
+              "name": "Kling",
+              "url": "https://klingai.com/",
+              "favicon": "images/vendor/kling.svg?v=1797436247"
+            },
+            {
+              "name": "Luma Dream Machine",
+              "url": "https://lumalabs.ai/dream-machine",
+              "favicon": "images/vendor/luma.svg?v=1797437926"
+            },
+            {
+              "name": "HeyGen",
+              "url": "https://www.heygen.com/",
+              "favicon": "images/vendor/heygen.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "AI 语音/音乐",
+          "items": [
+            {
+              "name": "ElevenLabs",
+              "url": "https://elevenlabs.io/",
+              "favicon": "images/vendor/elevenlabs.svg?v=1797437926"
+            },
+            {
+              "name": "Suno",
+              "url": "https://suno.com/",
+              "favicon": "images/vendor/suno.svg?v=1797437926"
+            },
+            {
+              "name": "Udio",
+              "url": "https://www.udio.com/",
+              "favicon": "images/vendor/udio.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "AI 工作流/平台",
+          "items": [
+            {
+              "name": "Dify",
+              "url": "https://dify.ai/",
+              "favicon": "images/vendor/dify.svg?v=1797436247"
+            },
+            {
+              "name": "Coze",
+              "url": "https://www.coze.com/",
+              "favicon": "images/vendor/coze.svg?v=1797437926"
+            },
+            {
+              "name": "n8n",
+              "url": "https://n8n.io/",
+              "favicon": "images/vendor/n8n.svg?v=1797437926"
+            },
+            {
+              "name": "Zapier AI",
+              "url": "https://zapier.com/ai/",
+              "favicon": "images/vendor/zapier-ai.svg?v=1797437926"
+            },
+            {
+              "name": "Langflow",
+              "url": "https://www.langflow.org/",
+              "favicon": "images/vendor/langflow.svg?v=1797437926"
+            },
+            {
+              "name": "Flowise",
+              "url": "https://flowiseai.com/",
+              "favicon": "images/vendor/flowise.svg?v=1797436247"
+            },
+            {
+              "name": "FastGPT",
+              "url": "https://fastgpt.io/",
+              "favicon": "images/vendor/fastgpt.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "模型与 API",
+          "items": [
+            {
+              "name": "OpenAI Platform",
+              "url": "https://platform.openai.com/",
+              "favicon": "images/vendor/openai-platform.svg?v=1797437926"
+            },
+            {
+              "name": "Anthropic Console",
+              "url": "https://console.anthropic.com/",
+              "favicon": "images/vendor/anthropic-console.svg?v=1797437926"
+            },
+            {
+              "name": "Google AI Studio",
+              "url": "https://aistudio.google.com/",
+              "favicon": "images/vendor/google-ai-studio.svg?v=1797437926"
+            },
+            {
+              "name": "Hugging Face Hub",
+              "url": "https://huggingface.co/",
+              "favicon": "images/vendor/huggingface-hub.svg?v=1797437926"
+            },
+            {
+              "name": "Ollama",
+              "url": "https://ollama.com/",
+              "favicon": "images/vendor/ollama.svg?v=1797437926"
+            },
+            {
+              "name": "Together AI",
+              "url": "https://www.together.ai/",
+              "favicon": "images/vendor/together-ai.svg?v=1797437926"
+            },
+            {
+              "name": "Groq",
+              "url": "https://groq.com/",
+              "favicon": "images/vendor/groq.svg?v=1797437926"
+            },
+            {
+              "name": "Replicate",
+              "url": "https://replicate.com/",
+              "favicon": "images/vendor/replicate.svg?v=1797437926"
+            },
+            {
+              "name": "SiliconFlow",
+              "url": "https://siliconflow.cn/",
+              "favicon": "images/vendor/siliconflow.svg?v=1797437926"
+            }
+          ]
+        },
+        {
+          "name": "AI 搜索/效率",
+          "items": [
+            {
+              "name": "You.com",
+              "url": "https://you.com/",
+              "favicon": "images/vendor/you.svg?v=1797437926"
+            },
+            {
+              "name": "Phind",
+              "url": "https://www.phind.com/",
+              "favicon": "images/vendor/phind.svg?v=1797437926"
+            },
+            {
+              "name": "Gamma",
+              "url": "https://gamma.app/",
+              "favicon": "images/vendor/gamma.svg?v=1797438105"
+            },
+            {
+              "name": "Notion AI",
+              "url": "https://www.notion.com/product/ai",
+              "favicon": "images/vendor/notion-ai.svg?v=1797436247"
+            },
+            {
+              "name": "Otter.ai",
+              "url": "https://otter.ai/",
+              "favicon": "images/vendor/otter.svg?v=1797437926"
+            }
+          ]
+        }
+      ],
+      "id": 24
+    },
+    {
+      "name": "影音娱乐",
+      "order": 1,
+      "items": [
+        {
+          "name": "vivyTV",
+          "url": "https://vivyv.com",
+          "desc": "自己做的一个看番小站，不打广告，没弹窗，打开就能看。",
+          "favicon": "images/vendor/vivytv.svg?v=1797438366"
+        },
+        {
+          "name": "视频平台",
+          "items": [
+            {
+              "name": "哔哩哔哩",
+              "url": "https://www.bilibili.com/",
+              "favicon": "images/vendor/simple-bilibili.svg?v=1797438611"
+            },
+            {
+              "name": "AcFun",
+              "url": "https://www.acfun.cn/",
+              "favicon": "images/vendor/site-acfun.svg?v=1797438611"
+            },
+            {
+              "name": "腾讯视频",
+              "url": "https://v.qq.com/",
+              "favicon": "images/vendor/site-78ab512100.svg?v=1797438611"
+            },
+            {
+              "name": "爱奇艺",
+              "url": "https://www.iqiyi.com/",
+              "favicon": "images/vendor/site-c9ccbdcefa.svg?v=1797438611"
+            },
+            {
+              "name": "优酷",
+              "url": "https://www.youku.com/",
+              "favicon": "images/vendor/site-8a9446f8dd.svg?v=1797438611"
+            },
+            {
+              "name": "芒果TV",
+              "url": "https://www.mgtv.com/",
+              "favicon": "images/vendor/site-tv.svg?v=1797438611"
+            },
+            {
+              "name": "咪咕视频",
+              "url": "https://www.miguvideo.com/",
+              "favicon": "images/vendor/site-3aa795ecb6.svg?v=1797438611"
+            },
+            {
+              "name": "抖音",
+              "url": "https://www.douyin.com/",
+              "favicon": "images/vendor/simple-tiktok.svg?v=1797438611"
+            },
+            {
+              "name": "快手",
+              "url": "https://www.kuaishou.com/",
+              "favicon": "images/vendor/simple-kuaishou.svg?v=1797438611"
+            },
+            {
+              "name": "西瓜视频",
+              "url": "https://www.ixigua.com/",
+              "favicon": "images/vendor/site-9123e06512.svg?v=1797438611"
+            },
+            {
+              "name": "好看视频",
+              "url": "https://haokan.baidu.com/",
+              "favicon": "images/vendor/site-387255efb2.svg?v=1797438611"
+            },
+            {
+              "name": "搜狐视频",
+              "url": "https://tv.sohu.com/",
+              "favicon": "images/vendor/site-c7eb38a0b8.svg?v=1797438611"
+            },
+            {
+              "name": "1905电影网",
+              "url": "https://www.1905.com/",
+              "favicon": "images/vendor/site-1905.svg?v=1797438611"
+            },
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com/",
+              "favicon": "images/vendor/simple-youtube.svg?v=1797438611"
+            },
+            {
+              "name": "Netflix",
+              "url": "https://www.netflix.com/",
+              "favicon": "images/vendor/simple-netflix.svg?v=1797438611"
+            },
+            {
+              "name": "Disney+",
+              "url": "https://www.disneyplus.com/",
+              "favicon": "images/vendor/site-disneyplus.svg?v=1797438611"
+            },
+            {
+              "name": "Amazon Prime Video",
+              "url": "https://www.primevideo.com/",
+              "favicon": "images/vendor/site-amazonprimevideo.svg?v=1797438611"
+            },
+            {
+              "name": "Max",
+              "url": "https://www.max.com/",
+              "favicon": "images/vendor/simple-max.svg?v=1797438611"
+            },
+            {
+              "name": "Apple TV+",
+              "url": "https://tv.apple.com/",
+              "favicon": "images/vendor/simple-appletv.svg?v=1797438611"
+            },
+            {
+              "name": "Hulu",
+              "url": "https://www.hulu.com/",
+              "favicon": "images/vendor/site-hulu.svg?v=1797438611"
+            },
+            {
+              "name": "Peacock",
+              "url": "https://www.peacocktv.com/",
+              "favicon": "images/vendor/site-peacock.svg?v=1797438611"
+            },
+            {
+              "name": "Paramount+",
+              "url": "https://www.paramountplus.com/",
+              "favicon": "images/vendor/simple-paramountplus.svg?v=1797438611"
+            },
+            {
+              "name": "Discovery+",
+              "url": "https://www.discoveryplus.com/",
+              "favicon": "images/vendor/site-discoveryplus.svg?v=1797438611"
+            },
+            {
+              "name": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/",
+              "favicon": "images/vendor/simple-crunchyroll.svg?v=1797438611"
+            },
+            {
+              "name": "Rakuten Viki",
+              "url": "https://www.viki.com/",
+              "favicon": "images/vendor/site-rakutenviki.svg?v=1797438611"
+            },
+            {
+              "name": "Vimeo",
+              "url": "https://vimeo.com/",
+              "favicon": "images/vendor/simple-vimeo.svg?v=1797438611"
+            }
+          ]
+        },
+        {
+          "name": "直播平台",
+          "items": [
+            {
+              "name": "斗鱼",
+              "url": "https://www.douyu.com/",
+              "favicon": "images/vendor/site-710eab25b5.svg?v=1797438611"
+            },
+            {
+              "name": "虎牙",
+              "url": "https://www.huya.com/",
+              "favicon": "images/vendor/site-f90d235cdc.svg?v=1797438611"
+            },
+            {
+              "name": "哔哩哔哩直播",
+              "url": "https://live.bilibili.com/",
+              "favicon": "images/vendor/simple-bilibili.svg?v=1797438611"
+            },
+            {
+              "name": "抖音直播",
+              "url": "https://live.douyin.com/",
+              "favicon": "images/vendor/simple-tiktok.svg?v=1797438611"
+            },
+            {
+              "name": "快手直播",
+              "url": "https://live.kuaishou.com/",
+              "favicon": "images/vendor/simple-kuaishou.svg?v=1797438611"
+            },
+            {
+              "name": "Twitch",
+              "url": "https://www.twitch.tv/",
+              "favicon": "images/vendor/simple-twitch.svg?v=1797438611"
+            },
+            {
+              "name": "Kick",
+              "url": "https://kick.com/",
+              "favicon": "images/vendor/simple-kick.svg?v=1797438611"
+            },
+            {
+              "name": "Trovo",
+              "url": "https://trovo.live/",
+              "favicon": "images/vendor/site-trovo.svg?v=1797438746"
+            }
+          ]
+        },
+        {
+          "name": "动漫漫画",
+          "items": [
+            {
+              "name": "哔哩哔哩漫画",
+              "url": "https://manga.bilibili.com/",
+              "favicon": "images/vendor/simple-bilibili.svg?v=1797438611"
+            },
+            {
+              "name": "腾讯动漫",
+              "url": "https://ac.qq.com/",
+              "favicon": "images/vendor/site-7fc1dffc0f.svg?v=1797438611"
+            },
+            {
+              "name": "快看漫画",
+              "url": "https://www.kuaikanmanhua.com/",
+              "favicon": "images/vendor/site-bb186476d2.svg?v=1797438611"
+            },
+            {
+              "name": "Anime News Network",
+              "url": "https://www.animenewsnetwork.com/",
+              "favicon": "images/vendor/site-animenewsnetwork.svg?v=1797438611"
+            }
+          ]
+        },
+        {
+          "name": "音乐音频",
+          "items": [
+            {
+              "name": "网易云音乐",
+              "url": "https://music.163.com/",
+              "favicon": "images/vendor/simple-neteasecloudmusic.svg?v=1797438611"
+            },
+            {
+              "name": "QQ音乐",
+              "url": "https://y.qq.com/",
+              "favicon": "images/vendor/simple-qq.svg?v=1797438611"
+            },
+            {
+              "name": "酷狗音乐",
+              "url": "https://www.kugou.com/",
+              "favicon": "images/vendor/site-351a620f32.svg?v=1797438611"
+            },
+            {
+              "name": "酷我音乐",
+              "url": "https://www.kuwo.cn/",
+              "favicon": "images/vendor/site-46b02df170.svg?v=1797438611"
+            },
+            {
+              "name": "汽水音乐",
+              "url": "https://qishui.douyin.com/",
+              "favicon": "images/vendor/site-2f83f72fee.svg?v=1797438611"
+            },
+            {
+              "name": "喜马拉雅",
+              "url": "https://www.ximalaya.com/",
+              "favicon": "images/vendor/site-37a635f96a.svg?v=1797438611"
+            },
+            {
+              "name": "蜻蜓FM",
+              "url": "https://www.qingting.fm/",
+              "favicon": "images/vendor/site-fm.svg?v=1797438611"
+            },
+            {
+              "name": "荔枝",
+              "url": "https://www.lizhi.fm/",
+              "favicon": "images/vendor/site-c3dee85b6f.svg?v=1797438611"
+            },
+            {
+              "name": "懒人听书",
+              "url": "https://www.lrts.me/",
+              "favicon": "images/vendor/site-c049937fa1.svg?v=1797438611"
+            },
+            {
+              "name": "Spotify",
+              "url": "https://www.spotify.com/",
+              "favicon": "images/vendor/simple-spotify.svg?v=1797438611"
+            },
+            {
+              "name": "Apple Music",
+              "url": "https://music.apple.com/",
+              "favicon": "images/vendor/simple-applemusic.svg?v=1797438611"
+            },
+            {
+              "name": "YouTube Music",
+              "url": "https://music.youtube.com/",
+              "favicon": "images/vendor/simple-youtubemusic.svg?v=1797438611"
+            },
+            {
+              "name": "Amazon Music",
+              "url": "https://music.amazon.com/",
+              "favicon": "images/vendor/simple-amazonmusic.svg?v=1797438611"
+            },
+            {
+              "name": "SoundCloud",
+              "url": "https://soundcloud.com/",
+              "favicon": "images/vendor/simple-soundcloud.svg?v=1797438611"
+            },
+            {
+              "name": "Deezer",
+              "url": "https://www.deezer.com/",
+              "favicon": "images/vendor/site-deezer.svg?v=1797438611"
+            },
+            {
+              "name": "Tidal",
+              "url": "https://tidal.com/",
+              "favicon": "images/vendor/simple-tidal.svg?v=1797438611"
+            },
+            {
+              "name": "Pandora",
+              "url": "https://www.pandora.com/",
+              "favicon": "images/vendor/simple-pandora.svg?v=1797438611"
+            },
+            {
+              "name": "iHeartRadio",
+              "url": "https://www.iheart.com/",
+              "favicon": "images/vendor/simple-iheartradio.svg?v=1797438611"
+            },
+            {
+              "name": "咪咕音乐",
+              "url": "https://music.migu.cn/",
+              "favicon": "images/vendor/site-migu.svg?v=1797438746"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "网络基础服务",
       "order": 1,
       "items": [
@@ -12,24 +680,11 @@
           "order": 1,
           "items": [
             {
-              "url": "http://www.google.com",
-              "favicon": "images/vendor/google.png",
-              "name": "Google",
-              "id": 4
-            },
-            {
-              "url": "http://www.bing.com",
-              "favicon": "images/vendor/bing.svg",
+              "url": "https://www.bing.com/",
+              "favicon": "images/vendor/bing.svg?v=1797422220",
               "name": "Bing",
-              "id": 5
-            },
-            {
-              "url": "http://www.baidu.com",
-              "favicon": "images/vendor/baidu.png",
-              "name": "Baidu",
-              "likes": 100,
-              "views": 200,
-              "id": 6
+              "id": 5,
+              "items": []
             }
           ],
           "id": 3
@@ -37,40 +692,83 @@
         {
           "name": "翻墙工具/免费VPN",
           "order": 2,
-          "items": [
-            {
-              "url": "https://github.com/XX-net/XX-Net",
-              "favicon": "images/vendor/xx-net.png",
-              "name": "XX-Net",
-              "id": 5
-            },
-            {
-              "url": "https://www.torproject.org/",
-              "favicon": "images/vendor/tor-logo.jpg",
-              "name": "Tor",
-              "title": "匿名安全访问",
-              "id": 6
-            },
-            {
-              "url": "https://github.com/getlantern/lantern",
-              "favicon": "images/vendor/lantern.png",
-              "name": "Lantern",
-              "id": 7
-            },
-            {
-              "url": "https://www.softether.org/",
-              "favicon": "images/vendor/softether.ico",
-              "name": "SoftEther",
-              "id": 8
-            },
-            {
-              "url": "https://shadowsocks.org",
-              "favicon": "images/vendor/shadowsocks.png",
-              "name": "shadowsocks",
-              "id": 9
-            }
-          ],
+          "items": [],
           "id": 4
+        },
+        {
+          "name": "Google",
+          "url": "https://www.google.com/",
+          "favicon": "images/vendor/google.svg?v=1797422858"
+        },
+        {
+          "name": "Baidu",
+          "url": "https://www.baidu.com/",
+          "favicon": "images/vendor/baidu.svg?v=1797422858"
+        },
+        {
+          "name": "XX-Net",
+          "url": "https://github.com/XX-net/XX-Net",
+          "favicon": "images/vendor/xx-net.svg?v=1797422858"
+        },
+        {
+          "name": "Tor",
+          "url": "https://www.torproject.org/",
+          "favicon": "images/vendor/tor-logo.svg?v=1797422858"
+        },
+        {
+          "name": "Lantern",
+          "url": "https://github.com/getlantern/lantern",
+          "favicon": "images/vendor/lantern.svg?v=1797422858"
+        },
+        {
+          "name": "SoftEther",
+          "url": "https://www.softether.org/",
+          "favicon": "images/vendor/softether.svg?v=1797422858"
+        },
+        {
+          "name": "shadowsocks",
+          "url": "https://shadowsocks.org",
+          "favicon": "images/vendor/shadowsocks.svg?v=1797422858"
+        },
+        {
+          "name": "Cloudflare DNS",
+          "url": "https://1.1.1.1/",
+          "favicon": "images/vendor/site-f104de7b7f.svg?v=1797437926"
+        },
+        {
+          "name": "Google Public DNS",
+          "url": "https://developers.google.com/speed/public-dns/",
+          "favicon": "images/vendor/google.svg?v=1797437460"
+        },
+        {
+          "name": "阿里公共 DNS",
+          "url": "https://dns.alidns.com/",
+          "favicon": "images/vendor/alidns.svg?v=1797437926"
+        },
+        {
+          "name": "DNSPod",
+          "url": "https://www.dnspod.cn/",
+          "favicon": "images/vendor/site-06fd27a20c.svg?v=1797437926"
+        },
+        {
+          "name": "jsDelivr",
+          "url": "https://www.jsdelivr.com/",
+          "favicon": "images/vendor/site-5168a0b9c8.svg?v=1797437926"
+        },
+        {
+          "name": "cdnjs",
+          "url": "https://cdnjs.com/",
+          "favicon": "images/vendor/site-6e7de4ee3e.svg?v=1797437926"
+        },
+        {
+          "name": "Speedtest",
+          "url": "https://www.speedtest.net/",
+          "favicon": "images/vendor/site-9daa55f388.svg?v=1797437926"
+        },
+        {
+          "name": "IPinfo",
+          "url": "https://ipinfo.io/",
+          "favicon": "images/vendor/site-346517b105.svg?v=1797437926"
         }
       ],
       "id": 2
@@ -80,28 +778,72 @@
       "order": 1,
       "items": [
         {
-          "url": "http://vim.org",
-          "favicon": "images/vendor/Vimlogo.svg",
-          "name": "Vim",
-          "id": 4
-        },
-        {
-          "url": "http://www.gnu.org/software/emacs/",
-          "favicon": "images/vendor/emacs.svg",
-          "name": "Emacs",
-          "id": 5
-        },
-        {
-          "url": "http://www.sublimetext.com/",
-          "favicon": "images/vendor/sublime.png",
+          "url": "https://www.sublimetext.com/",
+          "favicon": "images/vendor/sublime.svg?v=1797422220",
           "name": "Sublime Text",
-          "id": 6
+          "id": 6,
+          "items": []
         },
         {
-          "url": "https://notepad-plus-plus.org/",
-          "favicon": "images/vendor/Notepadplusplus.png",
+          "name": "Zed",
+          "url": "https://zed.dev/",
+          "favicon": "images/vendor/zed.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Vim",
+          "url": "https://www.vim.org/",
+          "favicon": "images/vendor/Vimlogo.svg?v=1797422858"
+        },
+        {
+          "name": "Emacs",
+          "url": "https://www.gnu.org/software/emacs/",
+          "favicon": "images/vendor/emacs.svg?v=1797422858"
+        },
+        {
           "name": "Notepad++",
-          "id": 7
+          "url": "https://notepad-plus-plus.org/",
+          "favicon": "images/vendor/Notepadplusplus.svg?v=1797422858"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/",
+          "favicon": "images/vendor/cursor.svg?v=1797437926"
+        },
+        {
+          "name": "Neovim",
+          "url": "https://neovim.io/",
+          "favicon": "images/vendor/neovim.svg?v=1797437926"
+        },
+        {
+          "name": "Nova",
+          "url": "https://nova.app/",
+          "favicon": "images/vendor/site-6e747c4965.svg?v=1797437926"
+        },
+        {
+          "name": "Helix",
+          "url": "https://helix-editor.com/",
+          "favicon": "images/vendor/site-87b2ccc969.svg?v=1797437926"
+        },
+        {
+          "name": "Micro",
+          "url": "https://micro-editor.github.io/",
+          "favicon": "images/vendor/site-db1ce45d60.svg?v=1797437926"
+        },
+        {
+          "name": "Kate",
+          "url": "https://kate-editor.org/",
+          "favicon": "images/vendor/site-a6cb3dfced.svg?v=1797437926"
+        },
+        {
+          "name": "Geany",
+          "url": "https://www.geany.org/",
+          "favicon": "images/vendor/site-b5df2dbdf4.svg?v=1797437926"
+        },
+        {
+          "name": "Pulsar",
+          "url": "https://pulsar-edit.dev/",
+          "favicon": "images/vendor/site-b3a907bf4c.svg?v=1797437926"
         }
       ],
       "id": 3
@@ -112,64 +854,81 @@
       "items": [
         {
           "url": "https://www.jetbrains.com/webstorm/",
-          "favicon": "images/vendor/webstorm.png",
+          "favicon": "images/vendor/webstorm.svg?v=1797422220",
           "name": "Web Storm",
-          "id": 5
-        },
-        {
-          "url": "https://atom.io/",
-          "favicon": "images/vendor/atom.ico",
-          "name": "Atom",
-          "children": [
-            {
-              "url": "https://nuclide.io/",
-              "favicon": "images/vendor/nuclide.png",
-              "name": "Nuclide"
-            }
-          ],
-          "id": 6
+          "id": 5,
+          "items": []
         },
         {
           "url": "https://code.visualstudio.com/",
-          "favicon": "images/vendor/vscode.ico",
+          "favicon": "images/vendor/vscode.svg?v=1797422220",
           "name": "VS Code",
-          "id": 7
-        },
-        {
-          "url": "https://netbeans.org/",
-          "name": "Netbeans",
-          "favicon": "images/vendor/netbeans.png",
-          "id": 8
+          "id": 7,
+          "items": []
         },
         {
           "url": "https://www.jetbrains.com/idea/",
-          "favicon": "images/vendor/idea.png",
+          "favicon": "images/vendor/idea.svg?v=1797422220",
           "name": "IntelliJ IDEA",
-          "id": 9
+          "id": 9,
+          "items": []
         },
         {
-          "url": "http://brackets.io/",
-          "favicon": "images/vendor/brackets.svg",
-          "name": "Adobe Brackets",
-          "id": 10
-        },
-        {
-          "url": "https://eclipse.org/",
-          "favicon": "images/vendor/eclipse.png",
-          "name": "Eclipse",
-          "id": 11
-        },
-        {
-          "url": "http://developer.android.com/sdk/index.html",
-          "favicon": "images/vendor/android-studio.svg",
-          "name": "Android Studio",
-          "id": 12
-        },
-        {
-          "url": "https://developer.apple.com/xcode/ide/",
-          "favicon": "images/vendor/xcode.png",
+          "url": "https://developer.apple.com/xcode/",
+          "favicon": "images/vendor/xcode.svg?v=1797422220",
           "name": "XCode",
-          "id": 13
+          "id": 13,
+          "items": []
+        },
+        {
+          "name": "Netbeans",
+          "url": "https://netbeans.apache.org/",
+          "favicon": "images/vendor/netbeans.svg?v=1797422858"
+        },
+        {
+          "name": "Eclipse",
+          "url": "https://www.eclipse.org/",
+          "favicon": "images/vendor/eclipse.svg?v=1797422858"
+        },
+        {
+          "name": "Android Studio",
+          "url": "https://developer.android.com/studio",
+          "favicon": "images/vendor/android-studio.svg?v=1797438366"
+        },
+        {
+          "name": "Visual Studio",
+          "url": "https://visualstudio.microsoft.com/",
+          "favicon": "images/vendor/site-f84a3e55d2.svg?v=1797437926"
+        },
+        {
+          "name": "PyCharm",
+          "url": "https://www.jetbrains.com/pycharm/",
+          "favicon": "images/vendor/site-4149ce0ee3.svg?v=1797437926"
+        },
+        {
+          "name": "GoLand",
+          "url": "https://www.jetbrains.com/go/",
+          "favicon": "images/vendor/site-3af42dbbbb.svg?v=1797437926"
+        },
+        {
+          "name": "RustRover",
+          "url": "https://www.jetbrains.com/rust/",
+          "favicon": "images/vendor/site-4d287cd8ff.svg?v=1797437926"
+        },
+        {
+          "name": "PhpStorm",
+          "url": "https://www.jetbrains.com/phpstorm/",
+          "favicon": "images/vendor/site-f7ab302060.svg?v=1797437926"
+        },
+        {
+          "name": "Rider",
+          "url": "https://www.jetbrains.com/rider/",
+          "favicon": "images/vendor/site-95116ecd84.svg?v=1797437926"
+        },
+        {
+          "name": "DataGrip",
+          "url": "https://www.jetbrains.com/datagrip/",
+          "favicon": "images/vendor/site-9b454287aa.svg?v=1797437926"
         }
       ],
       "id": 4
@@ -182,28 +941,18 @@
           "name": "代码托管",
           "items": [
             {
-              "url": "https://github.com",
-              "favicon": "images/vendor/github.png",
-              "name": "GitHub",
-              "id": 7
-            },
-            {
-              "url": "http://www.bitbucket.org",
-              "favicon": "images/vendor/bitbucket.ico",
+              "url": "https://bitbucket.org/",
+              "favicon": "images/vendor/bitbucket.svg?v=1797422220",
               "name": "BitBucket",
-              "id": 8
+              "id": 8,
+              "items": []
             },
             {
-              "url": "http://gitlab.com",
-              "favicon": "images/vendor/gitlab.png",
+              "url": "https://gitlab.com/",
+              "favicon": "images/vendor/gitlab.svg?v=1797422220",
               "name": "GitLab",
-              "id": 9
-            },
-            {
-              "url": "https://coding.net",
-              "favicon": "images/vendor/coding.png",
-              "name": "Coding",
-              "id": 10
+              "id": 9,
+              "items": []
             }
           ],
           "id": 6
@@ -212,25 +961,66 @@
           "name": "代码版本管理",
           "items": [
             {
-              "url": "http://git-scm.com/",
-              "favicon": "images/vendor/git.png",
+              "url": "https://git-scm.com/",
+              "favicon": "images/vendor/git.svg?v=1797422220",
               "name": "git",
-              "id": 8
+              "id": 8,
+              "items": []
             },
             {
               "url": "https://www.mercurial-scm.org/",
-              "favicon": "images/vendor/mercurial.jpg",
+              "favicon": "images/vendor/mercurial.svg?v=1797422220",
               "name": "Mercurial(hg)",
-              "id": 9
-            },
-            {
-              "url": "http://subversion.apache.org/",
-              "favicon": "images/vendor/svn.png",
-              "name": "subversion(svn)",
-              "id": 10
+              "id": 9,
+              "items": []
             }
           ],
           "id": 7
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com",
+          "favicon": "images/vendor/github.svg?v=1797422858"
+        },
+        {
+          "name": "Coding",
+          "url": "https://coding.net",
+          "favicon": "images/vendor/coding.svg?v=1797422858"
+        },
+        {
+          "name": "subversion(svn)",
+          "url": "https://subversion.apache.org/",
+          "favicon": "images/vendor/svn.svg?v=1797422858"
+        },
+        {
+          "name": "Gitea",
+          "url": "https://gitea.io/",
+          "favicon": "images/vendor/site-7ea3b6aadd.svg?v=1797437926"
+        },
+        {
+          "name": "Codeberg",
+          "url": "https://codeberg.org/",
+          "favicon": "images/vendor/site-f053e8c336.svg?v=1797437926"
+        },
+        {
+          "name": "SourceForge",
+          "url": "https://sourceforge.net/",
+          "favicon": "images/vendor/site-73c7e3ca93.svg?v=1797437926"
+        },
+        {
+          "name": "Mercurial",
+          "url": "https://www.mercurial-scm.org/",
+          "favicon": "images/vendor/site-4ff7199c5b.svg?v=1797437926"
+        },
+        {
+          "name": "Apache Subversion",
+          "url": "https://subversion.apache.org/",
+          "favicon": "images/vendor/site-da30f0ed87.svg?v=1797437926"
+        },
+        {
+          "name": "Fossil SCM",
+          "url": "https://fossil-scm.org/",
+          "favicon": "images/vendor/site-7476fe0259.svg?v=1797437926"
         }
       ],
       "id": 5
@@ -239,40 +1029,87 @@
       "name": "开发语言",
       "items": [
         {
-          "url": "http://nodejs.org",
-          "favicon": "images/vendor/nodejs.png",
+          "url": "https://nodejs.org/",
+          "favicon": "images/vendor/nodejs.svg?v=1797422220",
           "name": "Node.js",
-          "id": 7
+          "id": 7,
+          "items": []
         },
         {
-          "url": "https://www.python.org/",
-          "favicon": "images/vendor/python.svg",
-          "name": "Python",
-          "id": 8
-        },
-        {
-          "url": "http://php.net/",
-          "favicon": "images/vendor/php.svg",
+          "url": "https://www.php.net/",
+          "favicon": "images/vendor/php.svg?v=1797422220",
           "name": "PHP",
-          "id": 9
+          "id": 9,
+          "items": []
         },
         {
-          "url": "https://www.ruby-lang.org/",
-          "favicon": "images/vendor/ruby.svg",
+          "url": "https://swift.org/",
+          "favicon": "images/vendor/swift.svg?v=1797422220",
+          "name": "Swift",
+          "id": 11,
+          "items": []
+        },
+        {
+          "url": "https://go.dev/",
+          "favicon": "images/vendor/go.svg?v=1797422220",
+          "name": "Go",
+          "id": 12,
+          "items": []
+        },
+        {
+          "name": "Python",
+          "url": "https://www.python.org/",
+          "favicon": "images/vendor/python.svg?v=1797422858"
+        },
+        {
           "name": "Ruby",
-          "id": 10
+          "url": "https://www.ruby-lang.org/",
+          "favicon": "images/vendor/ruby.svg?v=1797422858"
         },
         {
-          "url": "https://developer.apple.com/swift/",
-          "favicon": "images/vendor/swift.svg",
-          "name": "swift",
-          "id": 11
+          "name": "TypeScript",
+          "url": "https://www.typescriptlang.org/",
+          "favicon": "images/vendor/site-558b544cf6.svg?v=1797437926"
         },
         {
-          "url": "https://golang.org/",
-          "favicon": "images/vendor/go.svg",
-          "name": "GO",
-          "id": 12
+          "name": "Rust",
+          "url": "https://www.rust-lang.org/",
+          "favicon": "images/vendor/site-f5e265d607.svg?v=1797437926"
+        },
+        {
+          "name": "Kotlin",
+          "url": "https://kotlinlang.org/",
+          "favicon": "images/vendor/site-539a3a5859.svg?v=1797437926"
+        },
+        {
+          "name": "Java",
+          "url": "https://openjdk.org/",
+          "favicon": "images/vendor/site-d52387880e.svg?v=1797437926"
+        },
+        {
+          "name": "C#",
+          "url": "https://dotnet.microsoft.com/en-us/languages/csharp",
+          "favicon": "images/vendor/csharp.svg?v=1797438105"
+        },
+        {
+          "name": "C/C++",
+          "url": "https://isocpp.org/",
+          "favicon": "images/vendor/cpp.svg?v=1797437926"
+        },
+        {
+          "name": "Dart",
+          "url": "https://dart.dev/",
+          "favicon": "images/vendor/site-35900d9872.svg?v=1797437926"
+        },
+        {
+          "name": "Scala",
+          "url": "https://www.scala-lang.org/",
+          "favicon": "images/vendor/site-3012dcff14.svg?v=1797437926"
+        },
+        {
+          "name": "Elixir",
+          "url": "https://elixir-lang.org/",
+          "favicon": "images/vendor/site-a12eb062ec.svg?v=1797437926"
         }
       ],
       "id": 6
@@ -284,34 +1121,25 @@
           "name": "浏览器",
           "items": [
             {
-              "url": "https://www.google.com/chrome/",
-              "favicon": "images/vendor/chrome.svg",
-              "name": "Chrome",
-              "id": 9
-            },
-            {
-              "url": "https://www.mozilla.org/en-US/firefox/products/",
-              "favicon": "images/vendor/firefox.png",
-              "name": "firefox",
-              "id": 10
-            },
-            {
               "url": "http://www.apple.com/safari/",
-              "favicon": "images/vendor/safari.png",
+              "favicon": "images/vendor/safari.svg?v=1797422220",
               "name": "safari",
-              "id": 11
+              "id": 11,
+              "items": []
             },
             {
               "url": "http://www.opera.com/",
-              "favicon": "images/vendor/opera.png",
+              "favicon": "images/vendor/opera.svg?v=1797422220",
               "name": "Opera",
-              "id": 12
+              "id": 12,
+              "items": []
             },
             {
               "url": "https://www.microsoft.com/zh-cn/windows/microsoft-edge",
-              "favicon": "images/vendor/edge.png",
+              "favicon": "images/vendor/edge.svg?v=1797422220",
               "name": "Edge",
-              "id": 13
+              "id": 13,
+              "items": []
             }
           ],
           "id": 8
@@ -321,15 +1149,17 @@
           "items": [
             {
               "url": "http://emmet.io/",
-              "favicon": "images/vendor/emmet.png",
+              "favicon": "images/vendor/emmet.svg?v=1797422220",
               "name": "emmet",
-              "id": 10
+              "id": 10,
+              "items": []
             },
             {
-              "url": "http://haml.info/",
-              "favicon": "images/vendor/haml.svg",
+              "url": "https://haml.info/",
+              "favicon": "images/vendor/haml.svg?v=1797422220",
               "name": "haml",
-              "id": 11
+              "id": 11,
+              "items": []
             }
           ],
           "id": 9
@@ -341,22 +1171,25 @@
               "name": "CSS可编程化",
               "items": [
                 {
-                  "url": "http://sass-lang.com/",
-                  "favicon": "images/vendor/sass.svg",
+                  "url": "https://sass-lang.com/",
+                  "favicon": "images/vendor/sass.svg?v=1797422220",
                   "name": "Sass",
-                  "id": 12
+                  "id": 12,
+                  "items": []
                 },
                 {
-                  "url": "http://lesscss.org/",
-                  "favicon": "images/vendor/less.png",
+                  "url": "https://lesscss.org/",
+                  "favicon": "images/vendor/less.svg?v=1797422220",
                   "name": "Less",
-                  "id": 13
+                  "id": 13,
+                  "items": []
                 },
                 {
-                  "url": "http://stylus-lang.com/",
-                  "favicon": "images/vendor/stylus.svg",
+                  "url": "https://stylus-lang.com/",
+                  "favicon": "images/vendor/stylus.svg?v=1797422220",
                   "name": "Stylus",
-                  "id": 14
+                  "id": 14,
+                  "items": []
                 }
               ],
               "id": 11
@@ -365,52 +1198,39 @@
               "name": "常用UI框架",
               "items": [
                 {
-                  "url": "http://getbootstrap.com",
-                  "favicon": "images/vendor/bootstrap.png",
+                  "url": "https://getbootstrap.com/",
+                  "favicon": "images/vendor/bootstrap.svg?v=1797422220",
                   "name": "Bootstrap",
-                  "id": 13
+                  "id": 13,
+                  "items": []
                 },
                 {
                   "url": "http://metroui.org.ua/",
-                  "favicon": "images/vendor/wn8.png",
+                  "favicon": "images/vendor/wn8.svg?v=1797422220",
                   "name": "Metro UI",
-                  "id": 14
+                  "id": 14,
+                  "items": []
                 },
                 {
-                  "url": "http://material.angularjs.org",
-                  "favicon": "images/vendor/angular.svg",
+                  "url": "https://m3.material.io/",
+                  "favicon": "images/vendor/angular.svg?v=1797422220",
                   "name": "Material Design",
-                  "id": 15
+                  "id": 15,
+                  "items": []
                 },
                 {
-                  "url": "http://purecss.io/",
-                  "favicon": "images/vendor/purecss.ico",
+                  "url": "https://purecss.io/",
+                  "favicon": "images/vendor/purecss.svg?v=1797422220",
                   "name": "Pure CSS",
-                  "id": 16
+                  "id": 16,
+                  "items": []
                 },
                 {
-                  "url": "http://ionicframework.com",
-                  "favicon": "images/vendor/ionic.png",
+                  "url": "https://ionicframework.com/",
+                  "favicon": "images/vendor/ionic.svg?v=1797422220",
                   "name": "Ionic",
-                  "id": 17
-                },
-                {
-                  "url": "http://jquerymobile.com/",
-                  "favicon": "images/vendor/jquerymobile.png",
-                  "name": "JQuery Mobile",
-                  "id": 18
-                },
-                {
-                  "url": "http://app-framework-software.intel.com/",
-                  "favicon": "images/vendor/intel.png",
-                  "name": "APP Framework",
-                  "id": 19
-                },
-                {
-                  "url": "http://www.polymer-project.org/",
-                  "favicon": "images/vendor/polymer.png",
-                  "name": "Polymer",
-                  "id": 20
+                  "id": 17,
+                  "items": []
                 }
               ],
               "id": 12
@@ -419,16 +1239,18 @@
               "name": "Web Font",
               "items": [
                 {
-                  "url": "http://fontawesome.io/",
+                  "url": "https://fontawesome.com/",
                   "name": "Font Awesome",
-                  "favicon": "images/vendor/fontawesome.ico",
-                  "id": 14
+                  "favicon": "images/vendor/fontawesome.svg?v=1797422220",
+                  "id": 14,
+                  "items": []
                 },
                 {
                   "url": "http://iconfont.cn/",
                   "name": "Icon Font",
-                  "favicon": "images/vendor/iconfont.ico",
-                  "id": 15
+                  "favicon": "images/vendor/iconfont.svg?v=1797422220",
+                  "id": 15,
+                  "items": []
                 }
               ],
               "id": 13
@@ -444,25 +1266,20 @@
               "order": 2,
               "items": [
                 {
-                  "url": "https://code.google.com/p/v8/",
-                  "favicon": "images/vendor/V8.png",
+                  "url": "https://v8.dev/",
+                  "favicon": "images/vendor/V8.svg?v=1797422220",
                   "name": "V8",
                   "title": "Chrome的js引擎",
-                  "id": 13
+                  "id": 13,
+                  "items": []
                 },
                 {
-                  "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey",
-                  "favicon": "images/vendor/spidermonkey.png",
+                  "url": "https://spidermonkey.dev/",
+                  "favicon": "images/vendor/spidermonkey.svg?v=1797422220",
                   "name": "SpiderMonkey",
                   "title": "FireFox的js引擎",
-                  "id": 14
-                },
-                {
-                  "url": "https://github.com/Microsoft/ChakraCore",
-                  "favicon": "images/vendor/wn8.png",
-                  "name": "ChakraCore",
-                  "title": "微软的浏览引擎Chakra",
-                  "id": 15
+                  "id": 14,
+                  "items": []
                 }
               ],
               "id": 12
@@ -475,22 +1292,18 @@
                   "name": "前端模板框架",
                   "items": [
                     {
-                      "url": "https://mozilla.github.io/nunjucks/",
-                      "favicon": "images/vendor/mozilla.svg",
-                      "name": "nunjucks",
-                      "id": 15
-                    },
-                    {
                       "url": "http://handlebarsjs.com/",
-                      "favicon": "images/vendor/handlebars.png",
+                      "favicon": "images/vendor/handlebars.svg?v=1797422220",
                       "name": "handlebars",
-                      "id": 16
+                      "id": 16,
+                      "items": []
                     },
                     {
-                      "url": "http://facebook.github.io/react/",
-                      "favicon": "images/vendor/reactjs.svg",
+                      "url": "https://react.dev/",
+                      "favicon": "images/vendor/reactjs.svg?v=1797422220",
                       "name": "React JS",
-                      "id": 17
+                      "id": 17,
+                      "items": []
                     }
                   ],
                   "id": 14
@@ -499,10 +1312,11 @@
                   "name": "浏览器功能增强/兼容性框架",
                   "items": [
                     {
-                      "url": "http://jquery.com/",
-                      "favicon": "images/vendor/jquery.png",
+                      "url": "https://jquery.com/",
+                      "favicon": "images/vendor/jquery.svg?v=1797422220",
                       "name": "JQuery",
-                      "id": 16
+                      "id": 16,
+                      "items": []
                     }
                   ],
                   "id": 15
@@ -513,14 +1327,16 @@
                     {
                       "url": "http://prototypejs.org/",
                       "name": "PrototypeJS",
-                      "favicon": "images/vendor/prototypejs.png",
-                      "id": 17
+                      "favicon": "images/vendor/prototypejs.svg?v=1797422220",
+                      "id": 17,
+                      "items": []
                     },
                     {
                       "url": "http://underscorejs.org/",
-                      "favicon": "images/vendor/underscore.png",
+                      "favicon": "images/vendor/underscore.svg?v=1797422220",
                       "name": "UnderScore JS",
-                      "id": 18
+                      "id": 18,
+                      "items": []
                     }
                   ],
                   "id": 16
@@ -529,46 +1345,53 @@
                   "name": "mv/mvc/mvvm框架",
                   "items": [
                     {
-                      "url": "http://angularjs.org",
-                      "favicon": "images/vendor/angular.png",
+                      "url": "https://angularjs.org/",
+                      "favicon": "images/vendor/angular.svg?v=1797422220",
                       "name": "Angular V1.X",
-                      "id": 18
+                      "id": 18,
+                      "items": []
                     },
                     {
-                      "url": "http://angular.io/",
-                      "favicon": "images/vendor/angular.svg",
+                      "url": "https://angular.dev/",
+                      "favicon": "images/vendor/angular.svg?v=1797422220",
                       "name": "Angular V2.X",
-                      "id": 19
+                      "id": 19,
+                      "items": []
                     },
                     {
-                      "url": "http://emberjs.com/",
-                      "favicon": "images/vendor/ember.png",
+                      "url": "https://emberjs.com/",
+                      "favicon": "images/vendor/ember.svg?v=1797422220",
                       "name": "EmberJS",
-                      "id": 20
+                      "id": 20,
+                      "items": []
                     },
                     {
-                      "url": "http://backbonejs.org/",
-                      "favicon": "images/vendor/backbone.png",
+                      "url": "https://backbonejs.org/",
+                      "favicon": "images/vendor/backbone.svg?v=1797422220",
                       "name": "Backbone",
-                      "id": 21
+                      "id": 21,
+                      "items": []
                     },
                     {
-                      "url": "http://vuejs.org/",
-                      "favicon": "images/vendor/vue.png",
+                      "url": "https://vuejs.org/",
+                      "favicon": "images/vendor/vue.svg?v=1797422220",
                       "name": "Vue.js",
-                      "id": 22
+                      "id": 22,
+                      "items": []
                     },
                     {
                       "url": "http://avalonjs.github.io/",
                       "name": "Avalon.JS",
-                      "favicon": "images/vendor/avalon.png",
-                      "id": 23
+                      "favicon": "images/vendor/avalon.svg?v=1797422220",
+                      "id": 23,
+                      "items": []
                     },
                     {
-                      "url": "http://knockoutjs.com/",
-                      "favicon": "images/vendor/knockout.jpg",
+                      "url": "https://knockoutjs.com/",
+                      "favicon": "images/vendor/knockout.svg?v=1797422220",
                       "name": "KnockoutJS",
-                      "id": 24
+                      "id": 24,
+                      "items": []
                     }
                   ],
                   "id": 17
@@ -583,25 +1406,162 @@
           "name": "在线开发/调试/设计网站",
           "items": [
             {
-              "url": "http://jsfiddle.net/",
-              "favicon": "images/vendor/jsfiddle.png",
+              "url": "https://jsfiddle.net/",
+              "favicon": "images/vendor/jsfiddle.svg?v=1797422220",
               "name": "JS Fiddle",
-              "id": 13
+              "id": 13,
+              "items": []
             },
             {
               "url": "https://codepen.io/",
-              "favicon": "images/vendor/codepen.png",
+              "favicon": "images/vendor/codepen.svg?v=1797422220",
               "name": "Code Pen",
-              "id": 14
+              "id": 14,
+              "items": []
             },
             {
-              "url": "http://plnkr.co/",
-              "favicon": "images/vendor/plunker.jpg",
+              "url": "https://plnkr.co/",
+              "favicon": "images/vendor/plunker.svg?v=1797422220",
               "name": "Plunker",
-              "id": 15
+              "id": 15,
+              "items": []
             }
           ],
           "id": 12
+        },
+        {
+          "name": "Vite",
+          "url": "https://vitejs.dev/",
+          "favicon": "images/vendor/vite.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Tailwind CSS",
+          "url": "https://tailwindcss.com/",
+          "favicon": "images/vendor/tailwindcss.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "TypeScript",
+          "url": "https://www.typescriptlang.org/",
+          "favicon": "images/vendor/typescript.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "MDN",
+          "url": "https://developer.mozilla.org/",
+          "favicon": "images/vendor/mdn.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Next.js",
+          "url": "https://nextjs.org/",
+          "favicon": "images/vendor/nextjs.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Nuxt",
+          "url": "https://nuxt.com/",
+          "favicon": "images/vendor/nuxt.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Svelte",
+          "url": "https://svelte.dev/",
+          "favicon": "images/vendor/svelte.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "SolidJS",
+          "url": "https://www.solidjs.com/",
+          "favicon": "images/vendor/solidjs.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "favicon": "images/vendor/shadcn.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Can I use",
+          "url": "https://caniuse.com/",
+          "favicon": "images/vendor/caniuse.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "npm",
+          "url": "https://www.npmjs.com/",
+          "favicon": "images/vendor/npm.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "pnpm",
+          "url": "https://pnpm.io/",
+          "favicon": "images/vendor/pnpm.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Bun",
+          "url": "https://bun.sh/",
+          "favicon": "images/vendor/bun.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "StackBlitz",
+          "url": "https://stackblitz.com/",
+          "favicon": "images/vendor/stackblitz.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Chrome",
+          "url": "https://www.google.com/chrome/",
+          "favicon": "images/vendor/chrome.svg?v=1797422858"
+        },
+        {
+          "name": "firefox",
+          "url": "https://www.mozilla.org/en-US/firefox/products/",
+          "favicon": "images/vendor/firefox.svg?v=1797422858"
+        },
+        {
+          "name": "nunjucks",
+          "url": "https://mozilla.github.io/nunjucks/",
+          "favicon": "images/vendor/mozilla.svg?v=1797422858"
+        },
+        {
+          "name": "ESLint",
+          "url": "https://eslint.org/",
+          "favicon": "images/vendor/site-7617890f25.svg?v=1797437926"
+        },
+        {
+          "name": "Prettier",
+          "url": "https://prettier.io/",
+          "favicon": "images/vendor/site-5908156987.svg?v=1797437926"
+        },
+        {
+          "name": "Biome",
+          "url": "https://biomejs.dev/",
+          "favicon": "images/vendor/site-c25aed4fa7.svg?v=1797437926"
+        },
+        {
+          "name": "Storybook",
+          "url": "https://storybook.js.org/",
+          "favicon": "images/vendor/site-e525977e7d.svg?v=1797437926"
+        },
+        {
+          "name": "Turborepo",
+          "url": "https://turbo.build/repo",
+          "favicon": "images/vendor/site-fbe0bbd8c6.svg?v=1797437926"
+        },
+        {
+          "name": "Swiper",
+          "url": "https://swiperjs.com/",
+          "favicon": "images/vendor/site-85c9c42971.svg?v=1797437926"
+        },
+        {
+          "name": "Motion",
+          "url": "https://motion.dev/",
+          "favicon": "images/vendor/site-8226588f03.svg?v=1797437926"
         }
       ],
       "id": 7
@@ -616,53 +1576,52 @@
               "name": "JS后端或全栈框架",
               "items": [
                 {
-                  "url": "http://expressjs.com/",
+                  "url": "https://expressjs.com/",
                   "order": 1,
-                  "favicon": "images/vendor/expressjs.png",
+                  "favicon": "images/vendor/expressjs.svg?v=1797422220",
                   "name": "Express JS",
-                  "id": 11
+                  "id": 11,
+                  "items": []
                 },
                 {
-                  "url": "http://loopback.io/",
+                  "url": "https://loopback.io/",
                   "order": 8,
-                  "favicon": "images/vendor/loopback.svg",
+                  "favicon": "images/vendor/loopback.svg?v=1797422220",
                   "name": "loopback",
-                  "id": 12
+                  "id": 12,
+                  "items": []
                 },
                 {
                   "url": "http://sailsjs.org/",
                   "order": 2,
-                  "favicon": "images/vendor/sails.png",
+                  "favicon": "images/vendor/sails.svg?v=1797422220",
                   "name": "Sails JS",
-                  "id": 13
+                  "id": 13,
+                  "items": []
                 },
                 {
-                  "url": "http://www.meteor.com",
+                  "url": "https://www.meteor.com/",
                   "order": 3,
-                  "favicon": "images/vendor/meteor.png",
+                  "favicon": "images/vendor/meteor.svg?v=1797422220",
                   "name": "Meteor",
-                  "id": 14
+                  "id": 14,
+                  "items": []
                 },
                 {
-                  "url": "http://koajs.com/",
-                  "order": 4,
-                  "favicon": "images/vendor/koa.png",
-                  "name": "koajs",
-                  "id": 15
-                },
-                {
-                  "url": "http://socket.io/",
+                  "url": "https://socket.io/",
                   "order": 5,
-                  "favicon": "images/vendor/socket.io.gif",
+                  "favicon": "images/vendor/socket.io.svg?v=1797422220",
                   "name": "Socket.io",
-                  "id": 16
+                  "id": 16,
+                  "items": []
                 },
                 {
-                  "url": "http://hapijs.com",
+                  "url": "https://hapi.dev/",
                   "order": 6,
-                  "favicon": "images/vendor/hapi.png",
+                  "favicon": "images/vendor/hapi.svg?v=1797422220",
                   "name": "Hapi",
-                  "id": 17
+                  "id": 17,
+                  "items": []
                 }
               ],
               "id": 10
@@ -672,9 +1631,10 @@
               "items": [
                 {
                   "url": "https://babeljs.io/",
-                  "favicon": "images/vendor/babel.png",
+                  "favicon": "images/vendor/babel.svg?v=1797422220",
                   "name": "babeljs",
-                  "id": 12
+                  "id": 12,
+                  "items": []
                 }
               ],
               "id": 11
@@ -683,16 +1643,99 @@
               "name": "nodejs模板引擎",
               "items": [
                 {
-                  "url": "http://jade-lang.com/",
-                  "favicon": "images/vendor/jade.jpg",
-                  "name": "jade",
-                  "id": 13
+                  "url": "https://pugjs.org/",
+                  "favicon": "images/vendor/jade.svg?v=1797422220",
+                  "name": "Pug",
+                  "id": 13,
+                  "items": []
                 }
               ],
               "id": 12
             }
           ],
           "id": 9
+        },
+        {
+          "name": "NestJS",
+          "url": "https://nestjs.com/",
+          "favicon": "images/vendor/nestjs.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Fastify",
+          "url": "https://fastify.dev/",
+          "favicon": "images/vendor/fastify.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Django",
+          "url": "https://www.djangoproject.com/",
+          "favicon": "images/vendor/django.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Flask",
+          "url": "https://flask.palletsprojects.com/",
+          "favicon": "images/vendor/flask.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "FastAPI",
+          "url": "https://fastapi.tiangolo.com/",
+          "favicon": "images/vendor/fastapi.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Spring Boot",
+          "url": "https://spring.io/projects/spring-boot",
+          "favicon": "images/vendor/springboot.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Laravel",
+          "url": "https://laravel.com/",
+          "favicon": "images/vendor/laravel.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "koajs",
+          "url": "https://koajs.com/",
+          "favicon": "images/vendor/koa.svg?v=1797422858"
+        },
+        {
+          "name": "Axum",
+          "url": "https://github.com/tokio-rs/axum",
+          "favicon": "images/vendor/site-0acc9c29b1.svg?v=1797437926"
+        },
+        {
+          "name": "Gin",
+          "url": "https://gin-gonic.com/",
+          "favicon": "images/vendor/site-d7ad223a94.svg?v=1797437926"
+        },
+        {
+          "name": "Echo",
+          "url": "https://echo.labstack.com/",
+          "favicon": "images/vendor/site-d31ef81130.svg?v=1797437926"
+        },
+        {
+          "name": "Actix",
+          "url": "https://actix.rs/",
+          "favicon": "images/vendor/site-cc8d6dc4bb.svg?v=1797437926"
+        },
+        {
+          "name": "Hono",
+          "url": "https://hono.dev/",
+          "favicon": "images/vendor/site-e321142be9.svg?v=1797437926"
+        },
+        {
+          "name": "Fiber",
+          "url": "https://gofiber.io/",
+          "favicon": "images/vendor/site-1dd29ce138.svg?v=1797437926"
+        },
+        {
+          "name": "Quart",
+          "url": "https://pgjones.gitlab.io/quart/",
+          "favicon": "images/vendor/site-de3810e60a.svg?v=1797437926"
         }
       ],
       "id": 8
@@ -702,33 +1745,61 @@
       "items": [
         {
           "url": "https://cordova.apache.org/",
-          "favicon": "images/vendor/cordova.png",
+          "favicon": "images/vendor/cordova.svg?v=1797422220",
           "name": "Cordova",
-          "id": 10
+          "id": 10,
+          "items": []
         },
         {
-          "url": "https://facebook.github.io/react-native/",
-          "favicon": "images/vendor/reactjs.svg",
+          "url": "https://reactnative.dev/",
+          "favicon": "images/vendor/reactjs.svg?v=1797422220",
           "name": "React Native",
-          "id": 11
+          "id": 11,
+          "items": []
         },
         {
           "url": "https://www.nativescript.org/",
-          "favicon": "images/vendor/nativescript.svg",
+          "favicon": "images/vendor/nativescript.svg?v=1797422220",
           "name": "NativeScript",
-          "id": 12
+          "id": 12,
+          "items": []
         },
         {
-          "url": "https://crosswalk-project.org/",
-          "favicon": "images/vendor/crosswalk.ico",
-          "name": "Crosswalk Project",
-          "id": 13
-        },
-        {
-          "url": "https://www.firebase.com/",
-          "favicon": "images/vendor/firebase.svg",
+          "url": "https://firebase.google.com/",
+          "favicon": "images/vendor/firebase.svg?v=1797422220",
           "name": "Firebase",
-          "id": 14
+          "id": 14,
+          "items": []
+        },
+        {
+          "name": "Flutter",
+          "url": "https://flutter.dev/",
+          "favicon": "images/vendor/site-c047b10eee.svg?v=1797437926"
+        },
+        {
+          "name": "Capacitor",
+          "url": "https://capacitorjs.com/",
+          "favicon": "images/vendor/site-f2b00b9e4a.svg?v=1797437926"
+        },
+        {
+          "name": "Expo",
+          "url": "https://expo.dev/",
+          "favicon": "images/vendor/site-c29f23f279.svg?v=1797437926"
+        },
+        {
+          "name": "Kotlin Multiplatform",
+          "url": "https://www.jetbrains.com/kotlin-multiplatform/",
+          "favicon": "images/vendor/site-2d8142f779.svg?v=1797437926"
+        },
+        {
+          "name": "Appium",
+          "url": "https://appium.io/",
+          "favicon": "images/vendor/site-ee80ff0afc.svg?v=1797437926"
+        },
+        {
+          "name": ".NET MAUI",
+          "url": "https://dotnet.microsoft.com/en-us/apps/maui",
+          "favicon": "images/vendor/dotnet-maui.svg?v=1797437926"
         }
       ],
       "id": 9
@@ -738,15 +1809,50 @@
       "items": [
         {
           "url": "https://www.twilio.com/",
-          "favicon": "images/vendor/twilio.svg",
+          "favicon": "images/vendor/twilio.svg?v=1797422220",
           "name": "twilio",
-          "id": 11
+          "id": 11,
+          "items": []
         },
         {
-          "url": "http://7glink.com/",
-          "favicon": "images/vendor/7glink.ico",
-          "name": "7glink",
-          "id": 12
+          "name": "阿里云短信",
+          "url": "https://www.aliyun.com/product/sms",
+          "favicon": "images/vendor/aliyun.svg?v=1797437460"
+        },
+        {
+          "name": "腾讯云短信",
+          "url": "https://cloud.tencent.com/product/sms",
+          "favicon": "images/vendor/tencent-cloud.svg?v=1797437926"
+        },
+        {
+          "name": "云片",
+          "url": "https://www.yunpian.com/",
+          "favicon": "images/vendor/yunpian.svg?v=1797437926"
+        },
+        {
+          "name": "容联云",
+          "url": "https://www.yuntongxun.com/",
+          "favicon": "images/vendor/ronglian.svg?v=1797438105"
+        },
+        {
+          "name": "Vonage",
+          "url": "https://www.vonage.com/",
+          "favicon": "images/vendor/site-24274a602e.svg?v=1797437926"
+        },
+        {
+          "name": "MessageBird",
+          "url": "https://www.messagebird.com/",
+          "favicon": "images/vendor/site-5f5a770063.svg?v=1797437926"
+        },
+        {
+          "name": "Plivo",
+          "url": "https://www.plivo.com/",
+          "favicon": "images/vendor/site-b3b1b43a57.svg?v=1797437926"
+        },
+        {
+          "name": "Sinch",
+          "url": "https://www.sinch.com/",
+          "favicon": "images/vendor/site-8a3d9894b0.svg?v=1797437926"
         }
       ],
       "id": 10
@@ -755,11 +1861,66 @@
       "name": "中间件技术",
       "items": [
         {
-          "url": "http://www.grpc.io/",
-          "favicon": "images/vendor/grpc.png",
-          "name": "grpc",
+          "url": "https://grpc.io/",
+          "favicon": "images/vendor/grpc.svg?v=1797422220",
+          "name": "gRPC",
           "title": "A high performance, open-source universal RPC framework",
-          "id": 12
+          "id": 12,
+          "items": []
+        },
+        {
+          "name": "Apache Kafka",
+          "url": "https://kafka.apache.org/",
+          "favicon": "images/vendor/kafka.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "NATS",
+          "url": "https://nats.io/",
+          "favicon": "images/vendor/nats.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "RabbitMQ",
+          "url": "https://www.rabbitmq.com/",
+          "favicon": "images/vendor/rabbitmq.svg?v=1797437926",
+          "items": []
+        },
+        {
+          "name": "Apache Pulsar",
+          "url": "https://pulsar.apache.org/",
+          "favicon": "images/vendor/pulsar.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Apache ActiveMQ",
+          "url": "https://activemq.apache.org/",
+          "favicon": "images/vendor/site-05d9c6659e.svg?v=1797437926"
+        },
+        {
+          "name": "Apache RocketMQ",
+          "url": "https://rocketmq.apache.org/",
+          "favicon": "images/vendor/site-e94bc19e56.svg?v=1797437926"
+        },
+        {
+          "name": "ZeroMQ",
+          "url": "https://zeromq.org/",
+          "favicon": "images/vendor/site-a9b9245e1c.svg?v=1797437926"
+        },
+        {
+          "name": "Eclipse Mosquitto",
+          "url": "https://mosquitto.org/",
+          "favicon": "images/vendor/site-c492ba308d.svg?v=1797437926"
+        },
+        {
+          "name": "Celery",
+          "url": "https://docs.celeryq.dev/",
+          "favicon": "images/vendor/site-31d15d604f.svg?v=1797437926"
+        },
+        {
+          "name": "Artemis",
+          "url": "https://activemq.apache.org/components/artemis/",
+          "favicon": "images/vendor/site-95630cefed.svg?v=1797437926"
         }
       ],
       "id": 11
@@ -768,70 +1929,145 @@
       "name": "云计算/云主机",
       "items": [
         {
-          "url": "http://aws.amazon.com/",
-          "favicon": "images/vendor/aws.png",
+          "url": "https://aws.amazon.com/",
+          "favicon": "images/vendor/aws.svg?v=1797422220",
           "name": "Amazon",
-          "id": 13
+          "id": 13,
+          "items": []
         },
         {
-          "url": "http://azure.microsoft.com/",
-          "favicon": "images/vendor/azure.ico",
+          "url": "https://azure.microsoft.com/",
+          "favicon": "images/vendor/azure.svg?v=1797422220",
           "name": "Azure",
-          "id": 14
+          "id": 14,
+          "items": []
         },
         {
-          "url": "https://cloud.google.com/",
-          "favicon": "images/vendor/google-cloud.svg",
-          "name": "Google Cloud",
-          "id": 15
-        },
-        {
-          "url": "http://www.aliyun.com/",
-          "favicon": "images/vendor/aliyun.jpg",
+          "url": "https://www.aliyun.com/",
+          "favicon": "images/vendor/aliyun.svg?v=1797422220",
           "name": "Aliyun",
-          "id": 16
+          "id": 16,
+          "items": []
         },
         {
           "url": "https://www.openshift.com/",
-          "favicon": "images/vendor/openshift.svg",
+          "favicon": "images/vendor/openshift.svg?v=1797422220",
           "name": "Open Shift",
-          "id": 17
+          "id": 17,
+          "items": []
         },
         {
           "url": "https://www.digitalocean.com/",
-          "favicon": "images/vendor/DigitalOcean.svg",
+          "favicon": "images/vendor/DigitalOcean.svg?v=1797422220",
           "name": "Digital Ocean",
-          "id": 18
-        },
-        {
-          "url": "https://www.linode.com/",
-          "favicon": "images/vendor/linode.svg",
-          "name": "Linode",
-          "id": 19
+          "id": 18,
+          "items": []
         },
         {
           "url": "https://www.heroku.com/",
-          "favicon": "images/vendor/heroku.png",
+          "favicon": "images/vendor/heroku.svg?v=1797422220",
           "name": "heroku",
-          "id": 20
+          "id": 20,
+          "items": []
         },
         {
           "url": "http://hadoop.apache.org/",
-          "favicon": "images/vendor/hadoop.svg",
+          "favicon": "images/vendor/hadoop.svg?v=1797422220",
           "name": "hadoop",
-          "id": 21
+          "id": 21,
+          "items": []
         },
         {
           "url": "https://www.openstack.org/",
-          "favicon": "images/vendor/openstack.png",
+          "favicon": "images/vendor/openstack.svg?v=1797422220",
           "name": "openstack",
-          "id": 22
+          "id": 22,
+          "items": []
         },
         {
-          "url": "https://www.docker.com/",
-          "favicon": "images/vendor/docker.png",
+          "name": "Vercel",
+          "url": "https://vercel.com/",
+          "favicon": "images/vendor/vercel.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Cloudflare",
+          "url": "https://www.cloudflare.com/",
+          "favicon": "images/vendor/cloudflare.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Kubernetes",
+          "url": "https://kubernetes.io/",
+          "favicon": "images/vendor/kubernetes.svg?v=1797437926",
+          "items": []
+        },
+        {
+          "name": "Railway",
+          "url": "https://railway.app/",
+          "favicon": "images/vendor/railway.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Fly.io",
+          "url": "https://fly.io/",
+          "favicon": "images/vendor/flyio.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/",
+          "favicon": "images/vendor/google-cloud.svg?v=1797422858"
+        },
+        {
+          "name": "Linode",
+          "url": "https://www.linode.com/",
+          "favicon": "images/vendor/linode.svg?v=1797422858"
+        },
+        {
           "name": "Docker",
-          "id": 23
+          "url": "https://www.docker.com/",
+          "favicon": "images/vendor/docker.svg?v=1797422858"
+        },
+        {
+          "name": "Oracle Cloud",
+          "url": "https://www.oracle.com/cloud/",
+          "favicon": "images/vendor/site-2e71a06ec6.svg?v=1797437926"
+        },
+        {
+          "name": "IBM Cloud",
+          "url": "https://www.ibm.com/cloud",
+          "favicon": "images/vendor/site-dd40ca3911.svg?v=1797437926"
+        },
+        {
+          "name": "华为云",
+          "url": "https://www.huaweicloud.com/",
+          "favicon": "images/vendor/huawei-cloud.svg?v=1797437926"
+        },
+        {
+          "name": "腾讯云",
+          "url": "https://cloud.tencent.com/",
+          "favicon": "images/vendor/tencent-cloud.svg?v=1797437926"
+        },
+        {
+          "name": "OVHcloud",
+          "url": "https://www.ovhcloud.com/",
+          "favicon": "images/vendor/site-c3aa4d56a8.svg?v=1797437926"
+        },
+        {
+          "name": "Hetzner",
+          "url": "https://www.hetzner.com/",
+          "favicon": "images/vendor/site-77f63742ea.svg?v=1797437926"
+        },
+        {
+          "name": "Scaleway",
+          "url": "https://www.scaleway.com/",
+          "favicon": "images/vendor/site-73c733efb0.svg?v=1797437926"
+        },
+        {
+          "name": "Render",
+          "url": "https://render.com/",
+          "favicon": "images/vendor/site-5e520da534.svg?v=1797437926"
         }
       ],
       "id": 12
@@ -841,46 +2077,86 @@
       "items": [
         {
           "url": "https://www.debian.org/",
-          "favicon": "images/vendor/debian.svg",
+          "favicon": "images/vendor/debian.svg?v=1797422220",
           "name": "Debian",
-          "id": 14
+          "id": 14,
+          "items": []
         },
         {
           "url": "https://www.centos.org/",
-          "favicon": "images/vendor/centos.svg",
+          "favicon": "images/vendor/centos.svg?v=1797422220",
           "name": "Centos",
-          "id": 15
+          "id": 15,
+          "items": []
         },
         {
-          "url": "http://www.ubuntu.com/",
-          "favicon": "images/vendor/ubuntu.svg",
+          "url": "https://ubuntu.com/",
+          "favicon": "images/vendor/ubuntu.svg?v=1797422220",
           "name": "Ubuntu",
-          "id": 16
+          "id": 16,
+          "items": []
         },
         {
           "url": "https://www.archlinux.org/",
-          "favicon": "images/vendor/arch.svg",
+          "favicon": "images/vendor/arch.svg?v=1797422220",
           "name": "Arch",
-          "id": 17
-        },
-        {
-          "url": "https://www.gentoo.org/",
-          "favicon": "images/vendor/gentoo.svg",
-          "name": "Gentoo",
-          "id": 18
+          "id": 17,
+          "items": []
         },
         {
           "url": "https://www.freebsd.org/",
-          "favicon": "images/vendor/freebsd.svg",
+          "favicon": "images/vendor/freebsd.svg?v=1797422220",
           "name": "FreeBSD",
-          "id": 19
+          "id": 19,
+          "items": []
         },
         {
           "url": "https://www.kali.org/",
-          "favicon": "images/vendor/kali.ico",
+          "favicon": "images/vendor/kali.svg?v=1797422220",
           "title": "Our Most Advanced Penetration Testing Distribution, Ever.",
           "name": "Kali",
-          "id": 20
+          "id": 20,
+          "items": []
+        },
+        {
+          "name": "Gentoo",
+          "url": "https://www.gentoo.org/",
+          "favicon": "images/vendor/gentoo.svg?v=1797422858"
+        },
+        {
+          "name": "Fedora",
+          "url": "https://getfedora.org/",
+          "favicon": "images/vendor/site-f12528995e.svg?v=1797437926"
+        },
+        {
+          "name": "openSUSE",
+          "url": "https://www.opensuse.org/",
+          "favicon": "images/vendor/site-0f43bf4d25.svg?v=1797437926"
+        },
+        {
+          "name": "Alpine Linux",
+          "url": "https://alpinelinux.org/",
+          "favicon": "images/vendor/site-a31c6568f7.svg?v=1797437926"
+        },
+        {
+          "name": "Rocky Linux",
+          "url": "https://rockylinux.org/",
+          "favicon": "images/vendor/site-fb09e86e32.svg?v=1797437926"
+        },
+        {
+          "name": "AlmaLinux",
+          "url": "https://almalinux.org/",
+          "favicon": "images/vendor/site-c158e3ead9.svg?v=1797437926"
+        },
+        {
+          "name": "Manjaro",
+          "url": "https://manjaro.org/",
+          "favicon": "images/vendor/site-3b58159e54.svg?v=1797437926"
+        },
+        {
+          "name": "Linux Mint",
+          "url": "https://linuxmint.com/",
+          "favicon": "images/vendor/site-1146869d45.svg?v=1797437926"
         }
       ],
       "id": 13
@@ -890,36 +2166,61 @@
       "items": [
         {
           "url": "https://ngrok.com/",
-          "favicon": "images/vendor/ngrok.png",
+          "favicon": "images/vendor/ngrok.svg?v=1797422220",
           "name": "ngrok",
           "title": "用于将本地服务器转化成网络服务器的工具",
-          "id": 15
+          "id": 15,
+          "items": []
         },
         {
-          "url": "http://localtunnel.me/",
-          "favicon": "images/vendor/localtunnel.ico",
-          "name": "localtunnel.me",
-          "title": "基于npm的功能类同ngrok的东西",
-          "id": 16
-        },
-        {
-          "url": "http://pagekite.net/",
-          "favicon": "images/vendor/pagekite.svg",
+          "url": "https://pagekite.net/",
+          "favicon": "images/vendor/pagekite.svg?v=1797422220",
           "name": "pagekite",
           "title": "功能类同ngrok的开源产品",
-          "id": 17
-        },
-        {
-          "url": "http://blog.qqbrowser.cc/",
-          "favicon": "images/vendor/qqbrowser.png",
-          "name": "weixin debug",
-          "id": 18
+          "id": 17,
+          "items": []
         },
         {
           "url": "https://www.charlesproxy.com/",
-          "favicon": "images/vendor/charlesproxyicon.svg",
+          "favicon": "images/vendor/charlesproxyicon.svg?v=1797422220",
           "name": "Charles Proxy",
-          "id": 19
+          "id": 19,
+          "items": []
+        },
+        {
+          "name": "localtunnel.me",
+          "url": "https://localtunnel.me/",
+          "favicon": "images/vendor/localtunnel.svg?v=1797422858"
+        },
+        {
+          "name": "Wireshark",
+          "url": "https://www.wireshark.org/",
+          "favicon": "images/vendor/site-3be6a3fe5a.svg?v=1797437926"
+        },
+        {
+          "name": "Fiddler",
+          "url": "https://www.telerik.com/fiddler",
+          "favicon": "images/vendor/site-556531f1d9.svg?v=1797437926"
+        },
+        {
+          "name": "mitmproxy",
+          "url": "https://mitmproxy.org/",
+          "favicon": "images/vendor/site-c24ba4deb3.svg?v=1797437926"
+        },
+        {
+          "name": "HTTPie",
+          "url": "https://httpie.io/",
+          "favicon": "images/vendor/site-f0659446e6.svg?v=1797437926"
+        },
+        {
+          "name": "webhook.site",
+          "url": "https://webhook.site/",
+          "favicon": "images/vendor/site-6cb24a7e69.svg?v=1797437926"
+        },
+        {
+          "name": "Burp Suite",
+          "url": "https://portswigger.net/burp",
+          "favicon": "images/vendor/site-1cd7bb621b.svg?v=1797437926"
         }
       ],
       "id": 14
@@ -928,42 +2229,88 @@
       "name": "数据库",
       "items": [
         {
-          "url": "http://www.mysql.com/",
-          "favicon": "images/vendor/mysql.svg",
-          "name": "Mysql",
-          "title": "用于将本地服务器转化成网络服务器的工具",
-          "id": 16
-        },
-        {
-          "url": "http://www.postgresql.org/",
-          "favicon": "images/vendor/postgresql.svg",
+          "url": "https://www.postgresql.org/",
+          "favicon": "images/vendor/postgresql.svg?v=1797422220",
           "name": "PostgreSQL",
-          "id": 17
-        },
-        {
-          "url": "https://www.mongodb.org/",
-          "favicon": "images/vendor/mongo.png",
-          "name": "Mongodb",
-          "id": 18
+          "id": 17,
+          "items": []
         },
         {
           "url": "https://mariadb.com/",
-          "favicon": "images/vendor/mariadb.png",
+          "favicon": "images/vendor/mariadb.svg?v=1797422220",
           "name": "mariadb",
-          "id": 19
-        },
-        {
-          "url": "https://google.github.io/lovefield/",
-          "favicon": "images/vendor/lovefield.png",
-          "name": "lovefield",
-          "title": "浏览器端的关系数据库",
-          "id": 20
+          "id": 19,
+          "items": []
         },
         {
           "url": "https://www.sqlite.org/",
-          "favicon": "images/vendor/sqlite.svg",
+          "favicon": "images/vendor/sqlite.svg?v=1797422220",
           "name": "sqlite",
-          "id": 21
+          "id": 21,
+          "items": []
+        },
+        {
+          "name": "MongoDB",
+          "url": "https://www.mongodb.com/",
+          "favicon": "images/vendor/mongodb.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Redis",
+          "url": "https://redis.io/",
+          "favicon": "images/vendor/redis.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/",
+          "favicon": "images/vendor/supabase.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "MySQL",
+          "url": "https://www.mysql.com/",
+          "favicon": "images/vendor/mysql.svg?v=1797422858"
+        },
+        {
+          "name": "Oracle Database",
+          "url": "https://www.oracle.com/database/",
+          "favicon": "images/vendor/oracle.svg?v=1797437926"
+        },
+        {
+          "name": "SQL Server",
+          "url": "https://www.microsoft.com/en-us/sql-server",
+          "favicon": "images/vendor/microsoft-sql-server.svg?v=1797437926"
+        },
+        {
+          "name": "ClickHouse",
+          "url": "https://clickhouse.com/",
+          "favicon": "images/vendor/site-431fce03ce.svg?v=1797437926"
+        },
+        {
+          "name": "Elasticsearch",
+          "url": "https://www.elastic.co/elasticsearch/",
+          "favicon": "images/vendor/site-45e23a1696.svg?v=1797437926"
+        },
+        {
+          "name": "Neo4j",
+          "url": "https://neo4j.com/",
+          "favicon": "images/vendor/site-4f16d2b1f3.svg?v=1797437926"
+        },
+        {
+          "name": "Apache Cassandra",
+          "url": "https://cassandra.apache.org/",
+          "favicon": "images/vendor/cassandra.svg?v=1797437926"
+        },
+        {
+          "name": "CockroachDB",
+          "url": "https://www.cockroachlabs.com/",
+          "favicon": "images/vendor/site-6f727aa3a1.svg?v=1797437926"
+        },
+        {
+          "name": "InfluxDB",
+          "url": "https://www.influxdata.com/",
+          "favicon": "images/vendor/site-b5d37746f9.svg?v=1797437926"
         }
       ],
       "id": 15
@@ -973,16 +2320,66 @@
       "items": [
         {
           "url": "https://httpd.apache.org/",
-          "favicon": "images/vendor/apache.svg",
+          "favicon": "images/vendor/apache.svg?v=1797422220",
           "name": "Apache",
           "title": "使用最广泛的Web服务器",
-          "id": 17
+          "id": 17,
+          "items": []
         },
         {
-          "url": "https://nginx.org",
-          "favicon": "images/vendor/nginx.svg",
+          "url": "https://nginx.org/",
+          "favicon": "images/vendor/nginx.svg?v=1797422220",
           "name": "NGINX",
-          "id": 18
+          "id": 18,
+          "items": []
+        },
+        {
+          "name": "Caddy",
+          "url": "https://caddyserver.com/",
+          "favicon": "images/vendor/caddy.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "OpenResty",
+          "url": "https://openresty.org/",
+          "favicon": "images/vendor/openresty.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Envoy",
+          "url": "https://www.envoyproxy.io/",
+          "favicon": "images/vendor/envoy.svg?v=1797437926",
+          "items": []
+        },
+        {
+          "name": "Lighttpd",
+          "url": "https://www.lighttpd.net/",
+          "favicon": "images/vendor/site-c526ebf393.svg?v=1797437926"
+        },
+        {
+          "name": "Apache Tomcat",
+          "url": "https://tomcat.apache.org/",
+          "favicon": "images/vendor/site-ae6252fb4b.svg?v=1797437926"
+        },
+        {
+          "name": "Jetty",
+          "url": "https://jetty.org/",
+          "favicon": "images/vendor/site-95dd2e7e15.svg?v=1797437926"
+        },
+        {
+          "name": "Traefik",
+          "url": "https://traefik.io/",
+          "favicon": "images/vendor/site-1f2cce69ea.svg?v=1797437926"
+        },
+        {
+          "name": "HAProxy",
+          "url": "https://www.haproxy.org/",
+          "favicon": "images/vendor/site-6a81215027.svg?v=1797437926"
+        },
+        {
+          "name": "LiteSpeed",
+          "url": "https://www.litespeedtech.com/",
+          "favicon": "images/vendor/site-284cd4eda0.svg?v=1797437926"
         }
       ],
       "id": 16
@@ -991,35 +2388,86 @@
       "name": "单元测试",
       "items": [
         {
-          "url": "http://mochajs.org/",
-          "favicon": "images/vendor/mocha.svg",
+          "url": "https://mochajs.org/",
+          "favicon": "images/vendor/mocha.svg?v=1797422220",
           "name": "mocha",
-          "id": 18
+          "id": 18,
+          "items": []
         },
         {
-          "url": "http://jasmine.github.io/",
-          "favicon": "images/vendor/jasmine.svg",
+          "url": "https://jasmine.github.io/",
+          "favicon": "images/vendor/jasmine.svg?v=1797422220",
           "name": "jasmine",
-          "id": 19
+          "id": 19,
+          "items": []
         },
         {
-          "url": "http://karma-runner.github.io/",
-          "favicon": "images/vendor/karma.png",
+          "url": "https://karma-runner.github.io/",
+          "favicon": "images/vendor/karma.svg?v=1797422220",
           "name": "karma",
-          "id": 20
+          "id": 20,
+          "items": []
         },
         {
-          "url": "http://qunitjs.com/",
-          "favicon": "images/vendor/qunit.svg",
+          "url": "https://qunitjs.com/",
+          "favicon": "images/vendor/qunit.svg?v=1797422220",
           "name": "QUnit",
-          "id": 21
+          "id": 21,
+          "items": []
         },
         {
-          "url": "https://github.com/sstephenson/bats",
-          "favicon": "images/vendor/github.png",
-          "name": "bats",
-          "title": "Bash Automated Testing System",
-          "id": 22
+          "name": "Vitest",
+          "url": "https://vitest.dev/",
+          "favicon": "images/vendor/vitest.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Jest",
+          "url": "https://jestjs.io/",
+          "favicon": "images/vendor/jest.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Playwright",
+          "url": "https://playwright.dev/",
+          "favicon": "images/vendor/playwright.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Cypress",
+          "url": "https://www.cypress.io/",
+          "favicon": "images/vendor/cypress.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Testing Library",
+          "url": "https://testing-library.com/",
+          "favicon": "images/vendor/site-a29c12020e.svg?v=1797437926"
+        },
+        {
+          "name": "Pytest",
+          "url": "https://pytest.org/",
+          "favicon": "images/vendor/site-526ee8cfa9.svg?v=1797437926"
+        },
+        {
+          "name": "JUnit",
+          "url": "https://junit.org/",
+          "favicon": "images/vendor/site-8965a291ed.svg?v=1797437926"
+        },
+        {
+          "name": "AVA",
+          "url": "https://github.com/avajs/ava",
+          "favicon": "images/vendor/site-293ebf9ad2.svg?v=1797437926"
+        },
+        {
+          "name": "Cucumber",
+          "url": "https://cucumber.io/",
+          "favicon": "images/vendor/site-039892fd59.svg?v=1797437926"
+        },
+        {
+          "name": "Testcontainers",
+          "url": "https://www.testcontainers.org/",
+          "favicon": "images/vendor/site-075a441322.svg?v=1797437926"
         }
       ],
       "id": 17
@@ -1028,40 +2476,148 @@
       "name": "持续集成(Continuous Integration)",
       "items": [
         {
-          "url": "http://jenkins-ci.org/",
-          "favicon": "images/vendor/jenkins.png",
+          "url": "https://www.jenkins.io/",
+          "favicon": "images/vendor/jenkins.svg?v=1797438492",
           "name": "Jenkins",
-          "id": 19
+          "id": 19,
+          "items": []
         },
         {
-          "url": "https://travis-ci.org/",
-          "favicon": "images/vendor/travis.gif",
+          "url": "https://travis-ci.com/",
+          "favicon": "images/vendor/travis.svg?v=1797422220",
           "name": "travis-ci",
-          "id": 20
+          "id": 20,
+          "items": []
         },
         {
-          "url": "https://saucelabs.com",
-          "favicon": "images/vendor/saucelabs.jpg",
+          "url": "https://saucelabs.com/",
+          "favicon": "images/vendor/saucelabs.svg?v=1797422220",
           "name": "saucelabs",
-          "id": 21
+          "id": 21,
+          "items": []
         },
         {
           "url": "https://www.browserstack.com/",
-          "favicon": "images/vendor/browserstack.png",
+          "favicon": "images/vendor/browserstack.svg?v=1797422220",
           "name": "browserstack",
-          "id": 22
+          "id": 22,
+          "items": []
+        },
+        {
+          "name": "GitHub Actions",
+          "url": "https://github.com/features/actions",
+          "favicon": "images/vendor/github-actions.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "GitLab CI",
+          "url": "https://docs.gitlab.com/ee/ci/",
+          "favicon": "images/vendor/gitlab.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "CircleCI",
+          "url": "https://circleci.com/",
+          "favicon": "images/vendor/circleci.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Buildkite",
+          "url": "https://buildkite.com/",
+          "favicon": "images/vendor/site-aae589500c.svg?v=1797437926"
+        },
+        {
+          "name": "TeamCity",
+          "url": "https://www.jetbrains.com/teamcity/",
+          "favicon": "images/vendor/site-3d2a26890d.svg?v=1797437926"
+        },
+        {
+          "name": "Drone",
+          "url": "https://www.drone.io/",
+          "favicon": "images/vendor/site-a178914dea.svg?v=1797437926"
+        },
+        {
+          "name": "Azure Pipelines",
+          "url": "https://azure.microsoft.com/en-us/products/devops/pipelines",
+          "favicon": "images/vendor/azure.svg?v=1797437460"
+        },
+        {
+          "name": "Bitbucket Pipelines",
+          "url": "https://bitbucket.org/product/features/pipelines",
+          "favicon": "images/vendor/bitbucket.svg?v=1797437460"
         }
       ],
       "id": 18
     },
     {
-      "name": "文档化与Resful API",
+      "name": "文档化与 RESTful API",
       "items": [
         {
-          "url": "http://swagger.io/",
-          "favicon": "images/vendor/swagger.png",
+          "url": "https://swagger.io/",
+          "favicon": "images/vendor/swagger.svg?v=1797422220",
           "name": "swagger",
-          "id": 20
+          "id": 20,
+          "items": []
+        },
+        {
+          "name": "Postman",
+          "url": "https://www.postman.com/",
+          "favicon": "images/vendor/postman.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Apifox",
+          "url": "https://apifox.com/",
+          "favicon": "images/vendor/apifox.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Hoppscotch",
+          "url": "https://hoppscotch.io/",
+          "favicon": "images/vendor/hoppscotch.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Stoplight",
+          "url": "https://stoplight.io/",
+          "favicon": "images/vendor/stoplight.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Redoc",
+          "url": "https://github.com/Redocly/redoc",
+          "favicon": "images/vendor/redoc.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "OpenAPI",
+          "url": "https://spec.openapis.org/oas/latest.html",
+          "favicon": "images/vendor/site-34b4714329.svg?v=1797437926"
+        },
+        {
+          "name": "AsyncAPI",
+          "url": "https://www.asyncapi.com/",
+          "favicon": "images/vendor/site-3a96dd0ba9.svg?v=1797437926"
+        },
+        {
+          "name": "Insomnia",
+          "url": "https://insomnia.rest/",
+          "favicon": "images/vendor/site-866d815adb.svg?v=1797437926"
+        },
+        {
+          "name": "ReadMe",
+          "url": "https://readme.com/",
+          "favicon": "images/vendor/site-7c87f61b51.svg?v=1797437926"
+        },
+        {
+          "name": "Mintlify",
+          "url": "https://mintlify.com/",
+          "favicon": "images/vendor/site-2cda144c75.svg?v=1797437926"
+        },
+        {
+          "name": "Scalar",
+          "url": "https://scalar.com/",
+          "favicon": "images/vendor/site-f60357a8d1.svg?v=1797437926"
         }
       ],
       "id": 19
@@ -1070,24 +2626,62 @@
       "name": "网络安全",
       "items": [
         {
+          "name": "OWASP",
+          "url": "https://owasp.org/",
+          "favicon": "images/vendor/owasp.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Let's Encrypt",
           "url": "https://letsencrypt.org/",
-          "name": "letsencrypt",
-          "favicon": "images/vendor/letsencrypt.png",
-          "title": "免费的SSL证书发放",
-          "id": 21
+          "favicon": "images/vendor/letsencrypt.svg?v=1797422220",
+          "items": []
         },
         {
-          "url": "https://nodesecurity.io/",
-          "name": "Node Security Project",
-          "favicon": "images/vendor/nodesecurity.png",
-          "title": "Node Secruity Project!",
-          "id": 22
+          "name": "Snyk",
+          "url": "https://snyk.io/",
+          "favicon": "images/vendor/snyk.svg?v=1797422220",
+          "items": []
         },
         {
-          "url": "https://www.cvedetails.com/",
           "name": "CVE Details",
-          "favicon": "images/vendor/cve.png",
-          "id": 23
+          "url": "https://www.cvedetails.com/",
+          "favicon": "images/vendor/cve.svg?v=1797422858"
+        },
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/",
+          "favicon": "images/vendor/site-601892ece7.svg?v=1797437926"
+        },
+        {
+          "name": "CISA",
+          "url": "https://www.cisa.gov/",
+          "favicon": "images/vendor/site-c4cf1337de.svg?v=1797437926"
+        },
+        {
+          "name": "SSL Labs",
+          "url": "https://www.ssllabs.com/",
+          "favicon": "images/vendor/site-546da4c3bd.svg?v=1797437926"
+        },
+        {
+          "name": "OWASP ZAP",
+          "url": "https://www.zaproxy.org/",
+          "favicon": "images/vendor/site-8005b77bf2.svg?v=1797437926"
+        },
+        {
+          "name": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/",
+          "favicon": "images/vendor/site-ae59b65fd1.svg?v=1797437926"
+        },
+        {
+          "name": "VirusTotal",
+          "url": "https://www.virustotal.com/",
+          "favicon": "images/vendor/site-f8b4c98d54.svg?v=1797437926"
+        },
+        {
+          "name": "security.txt",
+          "url": "https://securitytxt.org/",
+          "favicon": "images/vendor/site-b5a6ca9dac.svg?v=1797438105"
         }
       ],
       "id": 20
@@ -1097,10 +2691,63 @@
       "items": [
         {
           "url": "https://www.gnu.org/",
-          "favicon": "images/vendor/gnu.svg",
+          "favicon": "images/vendor/gnu.svg?v=1797422220",
           "name": "GNU",
           "title": "自由软件GNU项目",
-          "id": 22
+          "id": 22,
+          "items": []
+        },
+        {
+          "name": "GitLab",
+          "url": "https://gitlab.com/",
+          "favicon": "images/vendor/gitlab.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Gitee",
+          "url": "https://gitee.com/",
+          "favicon": "images/vendor/gitee.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "OpenCode",
+          "url": "https://opencode.ai/",
+          "favicon": "images/vendor/opencode.svg?v=1797437460"
+        },
+        {
+          "name": "Apache Software Foundation",
+          "url": "https://www.apache.org/",
+          "favicon": "images/vendor/site-78c2028200.svg?v=1797437926"
+        },
+        {
+          "name": "Linux Foundation",
+          "url": "https://www.linuxfoundation.org/",
+          "favicon": "images/vendor/site-0042ef9931.svg?v=1797437926"
+        },
+        {
+          "name": "Mozilla",
+          "url": "https://www.mozilla.org/",
+          "favicon": "images/vendor/site-502f1bd97b.svg?v=1797437926"
+        },
+        {
+          "name": "Eclipse Foundation",
+          "url": "https://www.eclipse.org/",
+          "favicon": "images/vendor/site-81224df306.svg?v=1797437926"
+        },
+        {
+          "name": "CNCF",
+          "url": "https://www.cncf.io/",
+          "favicon": "images/vendor/site-ef9ef7f5e5.svg?v=1797437926"
+        },
+        {
+          "name": "OpenSSF",
+          "url": "https://openssf.org/",
+          "favicon": "images/vendor/site-aa1a95823f.svg?v=1797437926"
+        },
+        {
+          "name": "Python Software Foundation",
+          "url": "https://www.python.org/psf/",
+          "favicon": "images/vendor/python.svg?v=1797437460"
         }
       ],
       "id": 21
@@ -1109,37 +2756,82 @@
       "name": "静态博客工具或服务",
       "items": [
         {
-          "url": "http://surge.sh/",
-          "favicon": "images/vendor/surge.svg",
+          "url": "https://surge.sh/",
+          "favicon": "images/vendor/surge.svg?v=1797422220",
           "name": "surge.sh",
           "title": "surge.sh静态网站服务",
-          "id": 23
+          "id": 23,
+          "items": []
         },
         {
           "url": "https://hexo.io/",
-          "favicon": "images/vendor/hexo.svg",
+          "favicon": "images/vendor/hexo.svg?v=1797422220",
           "name": "hexo",
-          "id": 24
+          "id": 24,
+          "items": []
         },
         {
           "url": "https://jekyllrb.com/",
-          "favicon": "images/vendor/jekyllrb.svg",
+          "favicon": "images/vendor/jekyllrb.svg?v=1797422220",
           "name": "Jekyllrb",
-          "id": 25
+          "id": 25,
+          "items": []
         },
         {
           "url": "https://www.netlify.com/",
-          "favicon": "images/vendor/netlify.svg",
+          "favicon": "images/vendor/netlify.svg?v=1797422220",
           "title": "支持SSH的静态化网站服务",
           "name": "netlify",
-          "id": 26
+          "id": 26,
+          "items": []
         },
         {
-          "url": "https://www.pubstorm.com/",
-          "favicon": "images/vendor/pubstorm.png",
-          "title": "支持SSH的静态化网站服务",
-          "name": "netlify",
-          "id": 27
+          "name": "Astro",
+          "url": "https://astro.build/",
+          "favicon": "images/vendor/astro.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "VitePress",
+          "url": "https://vitepress.dev/",
+          "favicon": "images/vendor/vitepress.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Docusaurus",
+          "url": "https://docusaurus.io/",
+          "favicon": "images/vendor/docusaurus.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "Hugo",
+          "url": "https://gohugo.io/",
+          "favicon": "images/vendor/site-1b3840b0b7.svg?v=1797437926"
+        },
+        {
+          "name": "Gatsby",
+          "url": "https://www.gatsbyjs.com/",
+          "favicon": "images/vendor/site-fd8faf7370.svg?v=1797437926"
+        },
+        {
+          "name": "Eleventy",
+          "url": "https://www.11ty.dev/",
+          "favicon": "images/vendor/site-f8463ba314.svg?v=1797437926"
+        },
+        {
+          "name": "MkDocs",
+          "url": "https://www.mkdocs.org/",
+          "favicon": "images/vendor/site-e95c17e10e.svg?v=1797437926"
+        },
+        {
+          "name": "Sphinx",
+          "url": "https://www.sphinx-doc.org/",
+          "favicon": "images/vendor/site-dcdfb5b004.svg?v=1797437926"
+        },
+        {
+          "name": "Nextra",
+          "url": "https://nextra.site/",
+          "favicon": "images/vendor/site-d7f0cd0e32.svg?v=1797437926"
         }
       ],
       "id": 22
@@ -1149,15 +2841,57 @@
       "items": [
         {
           "url": "https://www.pingxx.com/",
-          "favicon": "images/vendor/pingxx.ico",
+          "favicon": "images/vendor/pingxx.svg?v=1797422220",
           "name": "pingxx",
-          "id": 24
+          "id": 24,
+          "items": []
         },
         {
-          "url": "https://beecloud.cn/",
-          "favicon": "images/vendor/beecloud.ico",
+          "name": "Stripe",
+          "url": "https://stripe.com/",
+          "favicon": "images/vendor/stripe.svg?v=1797422220",
+          "items": []
+        },
+        {
+          "name": "PayPal",
+          "url": "https://www.paypal.com/",
+          "favicon": "images/vendor/paypal.svg?v=1797422220",
+          "items": []
+        },
+        {
           "name": "beecloud",
-          "id": 25
+          "url": "https://beecloud.cn/",
+          "favicon": "images/vendor/beecloud.svg?v=1797422858"
+        },
+        {
+          "name": "支付宝开放平台",
+          "url": "https://open.alipay.com/",
+          "favicon": "images/vendor/alipay.svg?v=1797437926"
+        },
+        {
+          "name": "微信支付",
+          "url": "https://pay.weixin.qq.com/",
+          "favicon": "images/vendor/wechat-pay.svg?v=1797437926"
+        },
+        {
+          "name": "Adyen",
+          "url": "https://www.adyen.com/",
+          "favicon": "images/vendor/site-5a48670b2f.svg?v=1797437926"
+        },
+        {
+          "name": "Checkout.com",
+          "url": "https://www.checkout.com/",
+          "favicon": "images/vendor/site-6a57e7e80f.svg?v=1797437926"
+        },
+        {
+          "name": "Square",
+          "url": "https://squareup.com/",
+          "favicon": "images/vendor/site-ceb46ca115.svg?v=1797437926"
+        },
+        {
+          "name": "Klarna",
+          "url": "https://www.klarna.com/",
+          "favicon": "images/vendor/site-2c561672f8.svg?v=1797437926"
         }
       ],
       "id": 23

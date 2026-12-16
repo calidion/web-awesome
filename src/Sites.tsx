@@ -1,40 +1,67 @@
-import "./scss/awesome.scss";
-import { faLink, faHeart, faEye } from "@fortawesome/free-solid-svg-icons";
+import type { SyntheticEvent } from "react";
 
-import { library } from "@fortawesome/fontawesome-svg-core";
-import { icon } from "@fortawesome/fontawesome";
+export type SiteNode = {
+  name: string;
+  url?: string;
+  desc?: string;
+  favicon?: string;
+  items?: SiteNode[];
+};
 
-library.add(faLink, faHeart, faEye);
-const link = icon({ prefix: "far", iconName: "link" });
-const heart = icon({ prefix: "far", iconName: "heart" });
-const eye = icon({ prefix: "far", iconName: "eye" });
+type Props = { item: SiteNode; depth: number; path?: number[] };
 
-function Sites(props: any) {
-  return (
-    <li className="title">
-      {props.item.url && (
-        <p>
-          <a
-            target="_blank"
-            title={props.item.name}
-            href={props.item.url}
-            className="item"
-          >
-            <img src={props.item.favicon || "images/loading.gif"} />
-          </a>
-          {/* <span className="likes">
-            <i className="fa fa-heart"></i> {props.likes ? props.likes : 0}
+export function nodeId(path: number[]) {
+  return `category-${path.join("-")}`;
+}
+
+function faviconSrc(item: SiteNode) {
+  if (item.favicon) return item.favicon;
+  return "";
+}
+
+function Sites({ item, depth, path = [] }: Props) {
+  const isLink = Boolean(item.url);
+  const children = item.items || [];
+  const icon = faviconSrc(item);
+
+  if (isLink) {
+    return (
+      <li className="site-node site-link-node">
+        <a className="site-card" href={item.url} target="_blank" rel="noreferrer" title={item.desc ? `${item.name} — ${item.desc}` : item.name}>
+          <span className="site-icon-wrap">
+            {icon ? (
+              <img
+                src={icon}
+                alt=""
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                onError={(e: SyntheticEvent<HTMLImageElement>) => {
+                  e.currentTarget.style.display = "none";
+                  e.currentTarget.nextElementSibling?.classList.remove("hidden-fallback");
+                }}
+              />
+            ) : null}
+            <span className={`site-icon-fallback ${icon ? "hidden-fallback" : ""}`} aria-hidden="true">
+              {item.name.slice(0, 1).toUpperCase()}
+            </span>
           </span>
-          <span className="views">
-            <i className="fa fa-eye"></i> {props.views ? props.likes : 0}
-          </span> */}
-        </p>
+          <span className="site-name">{item.name}</span>
+        </a>
+      </li>
+    );
+  }
+
+  const Heading = depth <= 1 ? "h3" : "h4";
+  return (
+    <li className={`site-node site-group depth-${depth}`}>
+      {item.name && <Heading id={nodeId(path)} className="group-title">{item.name}</Heading>}
+      {children.length > 0 && (
+        <ul className="site-list">
+          {children.map((child, index) => (
+            <Sites key={`${child.name}-${child.url || "group"}-${index}`} item={child} depth={depth + 1} path={[...path, index]} />
+          ))}
+        </ul>
       )}
-      {!props.item.url && <h3>{props.item.name}</h3>}
-      {props.item.items &&
-        props.item.items.map((item: any) => {
-          return <Sites item={item} />;
-        })}
     </li>
   );
 }

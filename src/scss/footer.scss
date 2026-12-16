@@ -1,15 +1,38 @@
-.footer,
-.header,
-.marketing {
-  padding-left: 4rem;
-  padding-right: 4rem;
+.footer {
+  margin: 22px 4px 0;
+  padding: 18px 8px 4px;
+  color: #6a7f7c;
 }
 
-.footer {
-  padding-top: 19px;
-  color: #777;
-  border-top: 1px solid #e5e5e5;
-  a {
-    margin-left: 1rem;
+.footer-copy {
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.footer-copy a {
+  color: var(--brand);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footer-copy a:hover {
+  text-decoration: underline;
+}
+
+.footer-sep {
+  color: #9bb0ad;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    margin: 16px 0 0;
+    padding: 14px 4px 0;
+  }
+  .footer-copy {
+    justify-content: center;
   }
 }

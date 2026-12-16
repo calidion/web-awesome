@@ -1,72 +1,76 @@
 import { useEffect, useState } from "react";
 import "./scss/awesome.scss";
-import Sites from "./Sites";
+import Sites, { SiteNode } from "./Sites";
+import Sidebar from "./Sidebar";
 
 function Awesome() {
-  let [percentage, setPercentage] = useState(0);
-  let [isFetched, setIsFetched] = useState(false);
-  let [sites, setSites] = useState(null);
-  let [error, setError] = useState(null);
-
-  console.log("awesome", percentage);
-
-  const fetchSites = () => {
-    fetch("./data/sites.json")
-      .then((response) => {
-        return response.json();
-      })
-      .then((json) => {
-        console.log("sites", json);
-        setSites(json);
-        setIsFetched(true);
-      })
-      .catch((e) => {
-        setError(error);
-      });
-  };
+  const [percentage, setPercentage] = useState(0);
+  const [isFetched, setIsFetched] = useState(false);
+  const [sites, setSites] = useState<SiteNode | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    console.log("useEffect");
-    let timer = setInterval(() => {
-      if (percentage >= 100 || isFetched) {
+    if (isFetched) return;
+    let cancelled = false;
+    const dataUrl = `${import.meta.env.BASE_URL}data/sites.json?v=${Date.now()}`;
+    fetch(dataUrl, { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((json: SiteNode) => {
+        if (cancelled) return;
+        setSites(json);
+        setIsFetched(true);
         setPercentage(100);
-        clearInterval(timer);
-      } else {
-        setPercentage(percentage + 1);
-      }
-    }, 50);
+      })
+      .catch((e: Error) => {
+        if (cancelled) return;
+        setError(e.message || "加载失败");
+        setIsFetched(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [isFetched]);
 
-    if (!isFetched) {
-      fetchSites();
-    }
-
+  useEffect(() => {
+    if (isFetched) return;
+    const timer = setInterval(() => {
+      setPercentage((p) => (p >= 90 ? 90 : p + 5));
+    }, 80);
     return () => clearInterval(timer);
-  });
+  }, [isFetched]);
 
   return (
-    <div className="row">
-      <div className="col-12 links">
+    <div className={`directory-layout${sites ? "" : " directory-layout-loading"}`}>
+      {sites && <Sidebar data={sites} />}
+      <section className="links card-surface">
+        <div className="links-head">
+          <div>
+            <p className="section-kicker">CURATED DIRECTORY</p>
+            <h2 className="section-title">精选站点目录</h2>
+          </div>
+          <p className="links-meta">覆盖前端、后端、运维与工程实践</p>
+        </div>
+
         {!isFetched && (
-          <div className="progress">
-            <div
-              className="progress-bar progress-bar-success progress-bar-striped active"
-              role="progressbar"
-              aria-valuenow={100}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              style={{ width: `${percentage}%` }}
-            ></div>
+          <div className="loading-wrap">
+            <div className="progress" role="progressbar" aria-label="加载进度" aria-valuenow={percentage} aria-valuemin={0} aria-valuemax={100}>
+              <div className="progress-bar progress-bar-striped progress-bar-animated" style={{ width: `${percentage}%` }} />
+            </div>
+            <p className="loading-text">正在加载站点数据...</p>
           </div>
         )}
-        {!isFetched && (
-          <p className="alert alert-info text-center">
-            正在加载中...如果长时间没有关闭此进度条，可能是你的浏览器不支持当前的网页
-          </p>
+
+        {error && <p className="alert alert-warning mb-0">站点数据加载失败：{error}</p>}
+
+        {isFetched && !error && sites && (
+          <ul className="root">
+            <Sites item={sites} depth={0} />
+          </ul>
         )}
-        {
-          isFetched && <ul className="root" ><Sites item={sites}/> </ul>
-        }
-      </div>
+      </section>
     </div>
   );
 }

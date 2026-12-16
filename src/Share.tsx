@@ -40,7 +40,7 @@ function Share() {
 
   document.body.appendChild(document.createElement("script")).src =
     "http://bdimg.share.baidu.com/static/api/js/share.js?cdnversion=" +
-    ~(-new Date() / 36e5);
+    ~(-Number(new Date()) / 36e5);
 
   return (
     <div id="share" className="hidden-xs">

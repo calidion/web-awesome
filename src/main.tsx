@@ -1,28 +1,23 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import App from "./App";
-import Fork from "./Fork";
-import Share from "./Share";
+import "bootstrap";
 import "./scss/index.scss";
+import Fork from "./Fork";
 import Info from "./Info";
 import SearchBar from "./SearchBar";
-
-import "bootstrap";
-import Footer from "./Footer";
-import Marketing from "./Marketing";
 import Awesome from "./Awesome";
+import Footer from "./Footer";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <Fork />
-    {/* <Share /> */}
-    <div className="container">
-      <Info />
-      <SearchBar />
-      <Awesome />
-      <Marketing />
-      <Footer />
+    <div className="app-shell">
+      <Fork />
+      <main className="container page-wrap">
+        <Info />
+        <SearchBar />
+        <Awesome />
+        <Footer />
+      </main>
     </div>
-    <App />
   </React.StrictMode>
 );

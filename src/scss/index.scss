@@ -1,15 +1,117 @@
-@import '~bootstrap/scss/bootstrap.scss';
+@import "~bootstrap/scss/bootstrap";
 
-// body {
-//   margin: 0;
-//   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-//     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-//     sans-serif;
-//   -webkit-font-smoothing: antialiased;
-//   -moz-osx-font-smoothing: grayscale;
-// }
+:root {
+  --bg: #f4f8f7;
+  --bg-accent: #e8f3f1;
+  --surface: #ffffff;
+  --surface-soft: #f8fbfa;
+  --ink: #16312d;
+  --muted: #5f7471;
+  --line: #dbe8e5;
+  --brand: #0f766e;
+  --brand-strong: #0b5f59;
+  --brand-soft: #dff1ee;
+  --shadow: 0 10px 30px rgba(22, 49, 45, 0.06);
+  --radius: 18px;
+}
 
-// code {
-//   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-//     monospace;
-// }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #d8ece8 0%, transparent 70%),
+    radial-gradient(900px 420px at 90% 0%, #eef6ea 0%, transparent 70%),
+    linear-gradient(180deg, var(--bg) 0%, #f7faf9 100%);
+  min-width: 320px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--brand);
+}
+
+.app-shell {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.page-wrap {
+  max-width: 1240px;
+  padding: 28px 20px 40px;
+  position: relative;
+}
+
+.card-surface {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section-kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--brand);
+}
+
+.section-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.fork-ribbon {
+  position: fixed;
+  top: 28px;
+  right: -48px;
+  z-index: 1000;
+  width: 220px;
+  padding: 8px 0;
+  text-align: center;
+  background: var(--brand);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transform: rotate(45deg);
+  box-shadow: 0 6px 16px rgba(15, 118, 110, 0.28);
+  transition: background-color 0.2s ease;
+}
+.fork-ribbon:hover {
+  color: #fff;
+  background: var(--brand-strong);
+}
+.fork-ribbon span {
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .page-wrap {
+    padding: 18px 14px 28px;
+  }
+  .fork-ribbon {
+    top: 18px;
+    right: -56px;
+    width: 200px;
+    font-size: 11px;
+  }
+  .section-title {
+    font-size: 1.15rem;
+  }
+}

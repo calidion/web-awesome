@@ -2,41 +2,31 @@ import "./scss/info.scss";
 
 function Info() {
   return (
-    <div className="header">
-      <div className="info-bar hidden-xs">
-        <a href="https://github.com/calidion/webfullstack-awesome">
-          <img src="https://img.shields.io/github/stars/3gcnbeta/www.svg?style=social&label=Star" />
-        </a>
-        <a href="https://github.com/calidion/webfullstack-awesomefork">
-          <img src="https://img.shields.io/github/forks/3gcnbeta/www.svg?style=social&label=Fork" />
-        </a>
-        <a href="https://github.com/calidion/webfullstack-awesome">
-          <img src="https://img.shields.io/github/watchers/3gcnbeta/www.svg?style=social&label=Watch" />
-        </a>
-        <a
-          href="https://github.com/calidion/webfullstack-awesome/issues/1"
-          target="_blank"
-          className="btn btn-xs btn-outline-primary"
-        >
-          新站提交
-        </a>
-        <a
-          href="https://github.com/calidion/webfullstack-awesome/issues/2"
-          target="_blank"
-          className="btn btn-xs btn-outline-success"
-        >
-          功能请求
-        </a>
-        <a
-          href="http://forum.webfullstack.me"
-          target="_blank"
-          className="btn btn-xs btn-outline-danger"
-        >
-          论坛交流
-        </a>
+    <header className="hero">
+      <div className="hero-top">
+        <div className="brand-mark">
+          <span className="brand-dot" />
+          <span className="brand-name">WebFullStack Awesome</span>
+        </div>
+        <div className="info-bar">
+          <a href="https://github.com/calidion/webfullstack-awesome" target="_blank" rel="noreferrer">
+            <img alt="GitHub stars" src="./images/badges/stars.svg" width="86" height="20" loading="lazy" />
+          </a>
+          <a href="https://github.com/calidion/webfullstack-awesome/fork" target="_blank" rel="noreferrer">
+            <img alt="GitHub forks" src="./images/badges/forks.svg" width="86" height="20" loading="lazy" />
+          </a>
+          <a href="https://github.com/calidion/webfullstack-awesome/issues/1" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-primary hero-btn">
+            新站提交
+          </a>
+          <a href="https://github.com/calidion/webfullstack-awesome/issues/2" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-secondary hero-btn">
+            功能请求
+          </a>
+        </div>
       </div>
-      <h3 className="text-muted">Web全栈开发网址导航</h3>
-    </div>
+      <p className="eyebrow">FULL-STACK WEB NAVIGATION</p>
+      <h1 className="hero-title">Web 全栈开发网址导航</h1>
+      <p className="hero-subtitle">精选前端、后端、运维与效率工具，帮你更快找到可信赖的开发资源。</p>
+    </header>
   );
 }
 

@@ -1,0 +1,134 @@
+.search-panel {
+  padding: 22px 24px;
+  margin: 0 4px 22px;
+}
+
+.search-panel-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 120px;
+  gap: 12px;
+  align-items: center;
+}
+
+.engine-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #cededa;
+  border-radius: 12px;
+  background: #fbfefd;
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: none;
+}
+.engine-btn:hover,
+.engine-btn:focus {
+  border-color: #9fcac3;
+  background: #f3faf8;
+  color: var(--ink);
+}
+.engine-btn::after {
+  margin-left: auto;
+}
+.engine-btn span {
+  margin-right: auto;
+}
+
+.engine-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 10px 24px rgba(22, 49, 45, 0.08);
+  min-width: 100%;
+}
+.engine-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 9px 10px;
+  color: var(--ink);
+  font-weight: 500;
+}
+.engine-option:hover {
+  background: #f0f8f6;
+  color: var(--ink);
+}
+
+.search-input {
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1px solid #cededa;
+  padding: 10px 14px;
+  font-size: 0.96rem;
+  background: #fbfefd;
+}
+.search-input:focus {
+  border-color: #7fc0b6;
+  box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.1);
+}
+
+.btn-query {
+  min-height: 46px;
+  border-radius: 12px;
+  font-weight: 700;
+  background: var(--brand);
+  border-color: var(--brand);
+}
+.btn-query:hover,
+.btn-query:focus {
+  background: var(--brand-strong);
+  border-color: var(--brand-strong);
+}
+.btn-query:disabled {
+  background: #9ab9b5;
+  border-color: #9ab9b5;
+}
+
+@media (max-width: 900px) {
+  .search-form {
+    grid-template-columns: 160px minmax(0, 1fr);
+  }
+  .btn-query {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-panel {
+    padding: 18px 16px;
+    margin: 0 0 16px;
+  }
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+  .search-hint {
+    width: 100%;
+  }
+}
