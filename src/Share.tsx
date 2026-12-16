@@ -3,12 +3,13 @@ import "./scss/share.scss";
 
 function Share() {
   let g: any = window;
+  const siteUrl = window.location.origin;
   g._bd_share_config = {
     common: {
       bdText: "Web全栈开发网址导航",
-      bdDesc: "了解最新全栈开发信息，了解全栈技能尽在http://webfullstack.me.",
-      bdUrl: "http://webfullstack.me",
-      bdPic: "http://webfullstack.me/favicon.ico",
+      bdDesc: `了解最新全栈开发信息，了解全栈技能尽在${siteUrl}.`,
+      bdUrl: siteUrl,
+      bdPic: `${siteUrl}/favicon.svg`,
     },
     share: [
       {
