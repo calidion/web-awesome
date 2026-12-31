@@ -6,8 +6,8 @@ function Share() {
   const siteUrl = window.location.origin;
   g._bd_share_config = {
     common: {
-      bdText: "Web全栈开发网址导航",
-      bdDesc: `了解最新全栈开发信息，了解全栈技能尽在${siteUrl}.`,
+      bdText: "田一块网址导航",
+      bdDesc: `精选各行业常用网站，一站式网址导航尽在${siteUrl}.`,
       bdUrl: siteUrl,
       bdPic: `${siteUrl}/favicon.svg`,
     },

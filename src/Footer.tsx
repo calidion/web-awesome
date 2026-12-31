@@ -4,7 +4,7 @@ function Footer() {
   return (
     <footer className="footer">
       <p className="footer-copy">
-        <span>© WebFullStack Awesome</span>
+        <span>© 田一块网址导航</span>
         <span className="footer-sep">·</span>
         <span>
           maintained by{" "}

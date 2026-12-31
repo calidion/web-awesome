@@ -5,8 +5,8 @@ function Info() {
     <header className="hero">
       <div className="hero-top">
         <div className="brand-mark">
-          <span className="brand-dot" />
-          <span className="brand-name">WebFullStack Awesome</span>
+          <img className="brand-avatar" src="./images/logo/calidion.svg" alt="" />
+          <span className="brand-name">田一块网址导航</span>
         </div>
         <div className="info-bar">
           <a href="https://github.com/calidion/webfullstack-awesome" target="_blank" rel="noreferrer">
@@ -23,9 +23,9 @@ function Info() {
           </a>
         </div>
       </div>
-      <p className="eyebrow">FULL-STACK WEB NAVIGATION</p>
-      <h1 className="hero-title">Web 全栈开发网址导航</h1>
-      <p className="hero-subtitle">精选前端、后端、运维与效率工具，帮你更快找到可信赖的开发资源。</p>
+      <p className="eyebrow">CURATED WEB DIRECTORY</p>
+      <h1 className="hero-title">田一块网址导航</h1>
+      <p className="hero-subtitle">精选通用、IT、建筑、化工、财会、芯片等各行业常用网站，帮你更快找到可信赖的网址资源。</p>
     </header>
   );
 }
