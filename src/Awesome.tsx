@@ -51,7 +51,7 @@ function Awesome() {
             <p className="section-kicker">CURATED DIRECTORY</p>
             <h2 className="section-title">精选站点目录</h2>
           </div>
-          <p className="links-meta">覆盖前端、后端、运维与工程实践</p>
+          <p className="links-meta">覆盖通用、IT、建筑、化工、财会、芯片与各行业站点</p>
         </div>
 
         {!isFetched && (

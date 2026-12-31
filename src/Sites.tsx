@@ -5,6 +5,7 @@ export type SiteNode = {
   url?: string;
   desc?: string;
   favicon?: string;
+  weight?: number;
   items?: SiteNode[];
 };
 
@@ -14,6 +15,10 @@ export function nodeId(path: number[]) {
   return `category-${path.join("-")}`;
 }
 
+export function orderedChildren(item: SiteNode): SiteNode[] {
+  return [...(item.items || [])].sort((a, b) => (b.weight ?? 0) - (a.weight ?? 0));
+}
+
 function faviconSrc(item: SiteNode) {
   if (item.favicon) return item.favicon;
   return "";
@@ -21,7 +26,7 @@ function faviconSrc(item: SiteNode) {
 
 function Sites({ item, depth, path = [] }: Props) {
   const isLink = Boolean(item.url);
-  const children = item.items || [];
+  const children = orderedChildren(item);
   const icon = faviconSrc(item);
 
   if (isLink) {

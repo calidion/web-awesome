@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { nodeId, type SiteNode } from "./Sites";
+import { nodeId, orderedChildren, type SiteNode } from "./Sites";
 import "./scss/sidebar.scss";
 
 type Props = { data: SiteNode };
@@ -13,7 +13,7 @@ type ItemProps = {
 
 function NavItem({ item, path, depth, active, onNavigate }: ItemProps) {
   if (item.url) return null;
-  const children = (item.items || [])
+  const children = orderedChildren(item)
     .map((child, index) => ({ child, index }))
     .filter(({ child }) => !child.url && child.name);
   const id = nodeId(path);
@@ -61,7 +61,7 @@ function Sidebar({ data }: Props) {
       </div>
       <nav aria-label="分类快速导航">
         <ul className="side-nav-list">
-          {(data.items || []).map((item, index) => (
+          {orderedChildren(data).map((item, index) => (
             <NavItem key={`${item.name}-${index}`} item={item} path={[index]} depth={0} active={active} onNavigate={setActive} />
           ))}
         </ul>
