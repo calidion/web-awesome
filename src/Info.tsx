@@ -9,16 +9,16 @@ function Info() {
           <span className="brand-name">田一块网址导航</span>
         </div>
         <div className="info-bar">
-          <a href="https://github.com/calidion/webfullstack-awesome" target="_blank" rel="noreferrer">
+          <a href="https://github.com/calidion/web-awesome" target="_blank" rel="noreferrer">
             <img alt="GitHub stars" src="./images/badges/stars.svg" width="86" height="20" loading="lazy" />
           </a>
-          <a href="https://github.com/calidion/webfullstack-awesome/fork" target="_blank" rel="noreferrer">
+          <a href="https://github.com/calidion/web-awesome/fork" target="_blank" rel="noreferrer">
             <img alt="GitHub forks" src="./images/badges/forks.svg" width="86" height="20" loading="lazy" />
           </a>
-          <a href="https://github.com/calidion/webfullstack-awesome/issues/1" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-primary hero-btn">
+          <a href="https://github.com/calidion/web-awesome/issues/1" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-primary hero-btn">
             新站提交
           </a>
-          <a href="https://github.com/calidion/webfullstack-awesome/issues/2" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-secondary hero-btn">
+          <a href="https://github.com/calidion/web-awesome/issues/2" target="_blank" rel="noreferrer" className="btn btn-sm btn-outline-secondary hero-btn">
             功能请求
           </a>
         </div>
