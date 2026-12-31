@@ -1288,15 +1288,7 @@
         {
           "name": "vivyTV",
           "weight": 935,
-          "items": [
-            {
-              "name": "vivyTV",
-              "url": "https://vivyv.com",
-              "favicon": "images/vendor/vivytv.svg?v=1797438366",
-              "weight": 81,
-              "desc": "自己做的一个看番小站，不打广告，没弹窗，打开就能看。"
-            }
-          ]
+          "items": []
         }
       ]
     },
@@ -6845,6 +6837,32 @@
               "url": "https://archive.org/",
               "favicon": "images/vendor/simple-internetarchive.svg?v=1798706012",
               "weight": 975
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "网友自荐",
+      "weight": 890,
+      "items": [
+        {
+          "name": "自荐网站",
+          "weight": 1000,
+          "items": [
+            {
+              "name": "58q8 山羊胡导航",
+              "url": "https://58q8.com/",
+              "favicon": "images/vendor/self-58q8.svg?v=1798719158",
+              "weight": 1000,
+              "desc": "AI 工具选型与工作流导航，收录 1294 个站点，提供场景包与国内可用核验。"
+            },
+            {
+              "name": "vivyTV",
+              "url": "https://vivyv.com",
+              "favicon": "images/vendor/vivytv.svg?v=1797438366",
+              "weight": 990,
+              "desc": "自己做的一个看番小站，不打广告，没弹窗，打开就能看。"
             }
           ]
         }
